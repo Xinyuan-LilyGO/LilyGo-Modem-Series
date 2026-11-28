@@ -60,7 +60,7 @@ All Standard series products share the following features:
 | Battery Type                 | Single-cell rechargeable Li-ion/LiPo (4.2 V full-charge) |
 | Battery Holder Voltage Range | 3.4V ~ 4.3V                                              |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > Do not use or charge LiFePO4 batteries, or any battery with a full-charge voltage other than 4.2 V, in these devices. These devices support only single-cell rechargeable Li-ion/LiPo batteries with a 4.2 V full-charge voltage.
 
@@ -158,7 +158,7 @@ Different models use different AT commands to control GPS antenna power:
 | T-SIM7600G-S3-Standard | AUX Power | `AT+CVAUXV=2800; AT+CVAUXS=1` | `AT+CVAUXS=0`                 |
 
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > A7670G+GPS orders use an external GPS module and can only use [S3_StandardSeries_External_GPS_Shield Example](../../../../examples/S3_StandardSeries_External_GPS_Shield/S3_StandardSeries_External_GPS_Shield.ino). Other GPS examples cannot be used.
 > 

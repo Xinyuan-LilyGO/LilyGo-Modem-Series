@@ -84,7 +84,7 @@
 
 7. Upload sketch
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. Unable to upload any code? Please see the FAQ below
 > 2. When opening the Arduino IDE, you will be prompted that there are new libraries that can be updated. Please do not click update. There is no guarantee that it can be compiled, run, etc. after the update. Make sure that the board is running normally before deciding whether to update. You have to Know that problems may occur after updating due to library differences, or the default configuration (such as TinyGSM) will be overwritten.
@@ -127,7 +127,7 @@
 | Default SDA     | 3                     | ✅️    |
 | Default SCL     | 2                     | ✅️    |
 
-> \[!TIP]
+> [!TIP]
 >
 > [ESP32-S3 Consolidated Pin Overview](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf)
 >
@@ -162,8 +162,8 @@ The power-on sequence is: power on all cameras -> power off all cameras -> delay
 
 | Features                        | Details   |
 | ------------------------------- | --------- |
-| 🔗USB-C input voltage range      | 4.5V~5.5V |
-| 🔗VBUS Pin input voltage range   | 4.5V~5.5V |
+| USB-C input voltage range      | 4.5V~5.5V |
+| VBUS Pin input voltage range   | 4.5V~5.5V |
 | ⚡Solar Input Voltage            | 5 ~ 6V    |
 | ⚡USB-C/Solar Charge Max Current | 500mA     |
 | 🔋Battery Voltage                | 3.7V      |
@@ -172,7 +172,7 @@ The power-on sequence is: power on all cameras -> power off all cameras -> delay
 | 📍**VBUS** ( Pin header)         | 5V        |
 | 📍**VBAT** ( Pin header)         | 4.2V      |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > Do not use or charge LiFePO4 batteries, or any battery with a full-charge voltage other than 4.2 V, in this device. This device supports only single-cell rechargeable Li-ion/LiPo batteries with a 4.2 V full-charge voltage.
 >
@@ -182,7 +182,7 @@ The power-on sequence is: power on all cameras -> power off all cameras -> delay
 * The minimum voltage of battery power supply depends on the discharge capacity of the battery. The minimum power supply voltage test using a voltage regulator can be as low as 2.7V (due to the low voltage stability of the voltage regulator)
 * The VBUS pin is on the same line as the USB-C port. When connected to USB-C, the VBUS pin will also have voltage. The VBUS pin can only be used for external power input and will not provide power to the outside.
 
-> \[!TIP]
+> [!TIP]
 >
 > 1. The onboard JST2.0 interface is only used to connect the solar panel to charge the battery, and cannot provide power to the board from this interface
 > 2. It is recommended to use a solar panel with an output voltage of 6V or 5V and a power of about 5-10W. Solar energy can only charge the battery. Without the battery, the panel cannot supply power.
@@ -204,7 +204,7 @@ The power-on sequence is: power on all cameras -> power off all cameras -> delay
 | Over-Discharge Current  | 4.6A     |
 | Short-Circuit Current   | 2 × 4.6A |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > Please note that the development board will not power on when connected to an 18650 battery. To activate battery power, you can use the following method to activate the BMS.
 >
 > Method: Plug into the USB-C port labeled ESP-USB. Please note that the Modem-USB port will not power or charge the development board.

@@ -24,7 +24,7 @@
 
 [1]: https://www.lilygo.cc/products/t-call-v1-4
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > There are two versions of T-Call A7670X. Please be careful to distinguish them. Please check the silkscreen on the front of the board to distinguish them.
 > T-Call A7670X 有两个版本,请注意区分，如何区分请查看板子正面丝印.
 > ![version](./images/version.png)
@@ -42,7 +42,7 @@
 | A7670G-LABE     | ❌   | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66 LTE-TDD:B34/B38/B39/B40/B41 GSM:850/900/1800/1900 |
 | A7670E-LASE     | ❌   | ✅          | ✅   | LTE-FDD:B1/B3/B5/B7/B8/B20  GSM:900/1800                                                                           |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > How to check the specific model version of the modem? Sending AT+SIMCOMATI can return the firmware version and hardware version used.
 >
 > Please note that whether the GNSS IPEX antenna connector is on the PCB or not depends on the actual modem version. The A7670G modem does not have internal GPS functionality, regardless of whether GPS is included in your order. If you purchased the A7670G with GPS, you will need to use an external GPS module.
@@ -109,7 +109,7 @@
 
 8. Upload sketch
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. Unable to upload any code? Please see the FAQ below
 > 2. When opening the Arduino IDE, you will be prompted that there are new libraries that can be updated. Please do not click update. There is no guarantee that it can be compiled, run, etc. after the update. Make sure that the board is running normally before deciding whether to update. You have to Know that problems may occur after updating due to library differences, or the default configuration (such as TinyGSM) will be overwritten.
@@ -127,7 +127,7 @@
 | Modem DTR    | 14   | 32   |
 | Board LED    | 12   | 13   |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > V1.0 and 1.1 use completely different pins, please pay attention to distinguish the versions
 > ESP32 models GPIO33 and above can only be set as input, not output
 > How to distinguish V1.0 from 1.1, check the silk screen on the PCB, which has the version information sprayed on it
@@ -136,9 +136,9 @@
 
 | Features             | Details |
 | -------------------- | ------- |
-| 🔗USB-C Input Voltage | 5V      |
+| USB-C Input Voltage | 5V      |
 
-> \[!TIP]
+> [!TIP]
 >
 > T-Call does not have a battery access function and can only be powered via USB-C
 >

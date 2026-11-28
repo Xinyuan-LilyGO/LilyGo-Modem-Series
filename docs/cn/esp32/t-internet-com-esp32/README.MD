@@ -16,11 +16,11 @@
 
 ### 产品
 
-| Product                                     | SOC            | Flash          | PSRAM         |
-| ------------------------------------------- | -------------- | -------------- | ------------- |
-| [T-Internet-COM Main board][1] | ESP32-WROVER-E | 16MB(Quad-SPI) | 8MB(Quad-SPI) |
+| Product                        | SOC            | Flash         | PSRAM         |
+| ------------------------------ | -------------- | ------------- | ------------- |
+| [T-Internet-COM Main board][1] | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) |
 
-[1]: https://lilygo.cc/products/a-t-pcie?variant=43043718725813
+[1]: https://lilygo.cc/products/t-internet-com
 
 ### PlatformIO 快速入门
 
@@ -58,10 +58,10 @@
     * 选择示例文件并打开以 `ino` 结尾的文件
 6. 在 Arduino IDE 中，在工具项目中选择相应的开发板，点击下方列表中的相应选项进行选择
 
-    | 名称                                 | 值                                |
+    | 名称                                 | 值                                   |
     | ------------------------------------ | ------------------------------------ |
     | Board                                | **ESP32 Dev Module**                 |
-    | Port                                 | 您的端口                            |
+    | Port                                 | 您的端口                             |
     | CPU Frequency                        | 240MHZ(WiFi/BT)                      |
     | Core Debug Level                     | None                                 |
     | Erase All Flash Before Sketch Upload | Disable                              |
@@ -84,7 +84,7 @@
 
 8. 上传 sketch
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. 无法上传任何代码？请查看下方的常见问题
 > 2. 打开 Arduino IDE 时，会提示有新的库可以更新。请点击不更新。更新后无法保证能够编译、运行等。请确保开发板正常运行后再决定是否更新。要知道由于库的差异，更新后可能会出现问题，或者默认配置（如 TinyGSM）将被覆盖。
@@ -109,25 +109,25 @@
 
 ### ⚡ Electrical parameters
 
-| 特性             | 详情 |
-| -------------------- | ------- |
-| 🔗USB-C 输入电压 | 5V      |
-| 🔗DC 输入电压    | 5~12V   |
+| 特性            | 详情  |
+| --------------- | ----- |
+| USB-C 输入电压 | 5V    |
+| DC 输入电压    | 5~12V |
 
 ### 按钮说明
 
-| 按钮 | 功能                            |
-| ------ | ----------------------------------- |
-| BOT    | 可自定义功能/下载模式 |
-| RSET   | 复位设备按钮                |
+| 按钮 | 功能                  |
+| ---- | --------------------- |
+| BOT  | 可自定义功能/下载模式 |
+| RSET | 复位设备按钮          |
 
 * Press and hold the BOT button before powering on. The board is now in waiting mode for downloading.
 * 以上命名方式以开发板丝印为准
 
 ### 天线说明
 
-|          | 功能                     |
-| -------- | ---------------------------- |
+|          | 功能             |
+| -------- | ---------------- |
 | SIM/MAIN | LTE 主天线接口   |
 | GPS/GNSS | GPS 有源天线接口 |
 
@@ -135,9 +135,9 @@
 
 ### LED 说明
 
-| 功能            | 颜色                |
-| ------------------- | -------------------- |
-| 模块状态        | RED   (On the modem) |
+| 功能         | 颜色                 |
+| ------------ | -------------------- |
+| 模块状态     | RED   (On the modem) |
 | 模块网络状态 | RED   (On the modem) |
 
 * 模块状态灯和网络状态灯无法关闭

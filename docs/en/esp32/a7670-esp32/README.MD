@@ -163,7 +163,7 @@
 
 | Features                        | Details                                                  |
 | ------------------------------- | -------------------------------------------------------- |
-| 🔗USB-C Input Voltage            | 5V                                                       |
+| USB-C Input Voltage            | 5V                                                       |
 | ⚡Solar Input Voltage            | 5~6V                                                     |
 | ⚡USB-C/Solar Charge Max Current | 500mA                                                    |
 | 🔋Battery Voltage                | 3.7V                                                     |

@@ -30,7 +30,7 @@
 
 * 语音通话版本需要购买带音频解码器的版本，否则无法进行语音通话。
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > 如何检查模块的具体型号版本？发送 AT+SIMCOMATI 可以返回使用的固件版本和硬件版本。
 >
 
@@ -96,7 +96,7 @@
 
 8. 上传 sketch
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. 请勿使用 USB-C 转 USB-C 为主板供电。请使用 USB-A 转 USB-C 为主板供电。Apple 电脑的 USB-C 端口无法直接为主板供电。
 > 2. 无法上传任何代码？请查看下方的常见问题
@@ -160,7 +160,7 @@
 * 外设电源控制引脚。使用 SD 或 modem 时，必须将此 GPIO 设置为高电平，否则这些功能无法使用。
 * ESP32 型号 GPIO33 及以上只能设置为输入，不能设置为输出
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > ESP32 版本由于 SD 卡使用 IO2 作为 CS，插入 SD 卡时无法在 Arduino IDE 中上传软件，因此上传新代码时必须取出 SD 卡
 >
 > GPIO4(PWRKEY),GPIO26(TX),GPIO27(RX), is exposed on the header pins. Do not connect any wires to the GPIO4 position on the header pins; keep it unconnected.
@@ -175,7 +175,7 @@
 
 | 特性                        | 详情 |
 | ------------------------------- | ------- |
-| 🔗USB-C 输入电压            | 5V      |
+| USB-C 输入电压            | 5V      |
 | ⚡太阳能输入电压            | 5~6V    |
 | ⚡USB-C/太阳能充电最大电流 | 500mA   |
 | 🔋电池电压                | 3.7V    |
@@ -183,14 +183,14 @@
 | 📍**VBUS** ( 排针)         | 5V      |
 | 📍**VBAT** ( 排针)         | 4.2V    |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 请勿在本设备中使用或充电磷酸铁锂（LiFePO4）电池，或任何充满电压不是 4.2 V 的电池；本设备仅支持充满电压为 4.2 V 的单节可充电锂离子/锂聚合物电池。
 >
 > Solar接口和USB-C两者可以同时存在.主板会优先选择USB端供电
 >
 
-> \[!TIP]
+> [!TIP]
 >
 > 1. 板载 JST2.0 接口仅用于连接太阳能板为电池充电，不能通过此接口为开发板供电
 > 2. 建议使用输出电压为 6V 或 5V、功率约 5-10W 的太阳能板。太阳能只能为电池充电。没有电池时，太阳能板无法供电。
@@ -211,7 +211,7 @@
 | 过放电流  | 3A         |
 | 芯片名称                | [DW01V][2] |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 在 USB 和电池之间切换时，开发板可能会重置并重启设备。这是正常的，因为开发板没有无缝电源切换解决方案。
 >

@@ -24,7 +24,7 @@
 
 [1]: https://www.lilygo.cc/products/t-call-v1-4
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > There are two versions of T-Call A7670X. Please be careful to distinguish them. Please check the silkscreen on the front of the board to distinguish them.
 > T-Call A7670X 有两个版本,请注意区分，如何区分请查看板子正面丝印.
 > ![version](../../../en/esp32/t-call-a7670x/images/version.png)
@@ -42,7 +42,7 @@
 | A7670G-LABE     | ❌   | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66 LTE-TDD:B34/B38/B39/B40/B41 GSM:850/900/1800/1900 |
 | A7670E-LASE     | ❌   | ✅          | ✅   | LTE-FDD:B1/B3/B5/B7/B8/B20  GSM:900/1800                                                                           |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > 如何检查模块的具体型号版本？发送 AT+SIMCOMATI 可以返回使用的固件版本和硬件版本。
 >
 > 请注意，GNSS IPEX 天线连接器是否在 PCB 上取决于实际的模块版本。 The A7670G modem does not have internal GPS functionality, regardless of whether GPS is included in your order. If you purchased the A7670G with GPS, you will need to use an external GPS module.
@@ -109,7 +109,7 @@
 
 8. 上传 sketch
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. 无法上传任何代码？请查看下方的常见问题
 > 2. 打开 Arduino IDE 时，会提示有新的库可以更新。请点击不更新。更新后无法保证能够编译、运行等。请确保开发板正常运行后再决定是否更新。要知道由于库的差异，更新后可能会出现问题，或者默认配置（如 TinyGSM）将被覆盖。
@@ -127,7 +127,7 @@
 | Modem DTR    | 14   | 32   |
 | Board LED    | 12   | 13   |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > V1.0 and 1.1 use completely different pins, please pay attention to distinguish the versions
 > ESP32 型号 GPIO33 及以上只能设置为输入，不能设置为输出
 > How to distinguish V1.0 from 1.1, check the silk screen on the PCB, which has the version information sprayed on it
@@ -136,9 +136,9 @@
 
 | 特性             | 详情 |
 | -------------------- | ------- |
-| 🔗USB-C 输入电压 | 5V      |
+| USB-C 输入电压 | 5V      |
 
-> \[!TIP]
+> [!TIP]
 >
 > T-Call 没有电池接入功能，只能通过 USB-C 供电
 >

@@ -109,7 +109,7 @@
 | ETH RESET    | NC       | ❌    |
 | Board LED    | 38       | ❌    |
 
-> \[!TIP]
+> [!TIP]
 >
 > [ESP32-S3 Consolidated Pin Overview](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf)
 >
@@ -198,8 +198,8 @@
 
 | Features             | Details                     |
 | -------------------- | --------------------------- |
-| 🔗USB-C Input Voltage | 5V                          |
-| 🔗POE                 | Class 0/IEEE 802.3AF/36~57V |
+| USB-C Input Voltage | 5V                          |
+| POE                 | Class 0/IEEE 802.3AF/36~57V |
 
 ### Button Description
 

@@ -60,7 +60,7 @@ Standard系列是LilyGo推出的基于ESP32-S3的蜂窝物联网开发板，具�
 | 电池类型         | 仅限单节可充电锂离子/锂聚合物（Li-ion/LiPo）电池（充满电压 4.2 V） |
 | 电池座电压范围   | 3.4V ~ 4.3V |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 请勿在这些设备中使用或充电磷酸铁锂（LiFePO4）电池，或任何充满电压不是 4.2 V 的电池；这些设备仅支持充满电压为 4.2 V 的单节可充电锂离子/锂聚合物电池。
 
@@ -157,7 +157,7 @@ Standard系列是LilyGo推出的基于ESP32-S3的蜂窝物联网开发板，具�
 | T-SIM7080G-S3-Standard | 5         | `AT+SGPIO=0,5,1,1`            | `AT+SGPIO=0,5,1,0`            |
 | T-SIM7600G-S3-Standard | AUX Power | `AT+CVAUXV=2800; AT+CVAUXS=1` | `AT+CVAUXS=0`                 |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > A7670G+GPS 使用外置 GPS 模块，只能使用 [S3_StandardSeries_External_GPS_Shield Example](../../../../examples/S3_StandardSeries_External_GPS_Shield/S3_StandardSeries_External_GPS_Shield.ino)示例.其他 GPS 示例无法使用。
 >

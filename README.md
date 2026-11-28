@@ -21,7 +21,7 @@
 - 2025/07/09 : Completed support for SIM7600 series
 - The TinyGSM used in the example is a [fork](https://github.com/lewisxhe/TinyGSM) to support A7670,A7608,SIM7672G,SIM7670G, If you use the master branch, the compilation will not go smoothly
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > If you encounter a problem during use, first check whether the modem's current firmware version is the latest, and then search for [issues](https://github.com/Xinyuan-LilyGO/LilyGo-Modem-Series/issues) to see if there are similar issues.
 >
 

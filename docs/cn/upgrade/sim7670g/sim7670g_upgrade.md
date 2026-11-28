@@ -23,7 +23,7 @@
 
 - [SIM7670G UpgradeTools](https://drive.google.com/file/d/19M-_COv_gkZ9KBwzqfWTWWJSYUEjOK8-/view?usp=sharing)
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > 请不要使用旧版本的刷机工具，因为它们在某些电脑上无法选择端口。
 >
 > 如果使用旧版本FlashTools，千万不要勾选EraseAll,否则会造成射频丢失导致modem无法工作,LilyGo 不推荐使用旧版FlashTools
@@ -43,7 +43,7 @@
 - [🟡:2388B04SIM767XM5A_M_SIM7670G-MNGV_V202250121](https://drive.google.com/file/d/1VCdWaWFyk2PfM0WGyceXML_7lgFYbyWe/view?usp=sharing)
 - [🟣最新:2397B01SIM767XM5A_M_SIM7670G-MNGV_V202260204](https://drive.google.com/file/d/149J1sh5L-iGmuGjyTjAG6a75QdGARiro/view?usp=sharing)
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 注意：如果软件更新未在指定时间内进行，调制解调器将自动退出更新模式。此时，您需要按住调制解调器的 BOOT 按钮重新进入下载模式。
 >

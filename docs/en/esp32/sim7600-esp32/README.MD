@@ -30,7 +30,7 @@
 
 * The voice call version requires the purchase of the version with an audio decoder; otherwise, voice calls are not possible.
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > How to check the specific model version of the modem? Sending AT+SIMCOMATI can return the firmware version and hardware version used.
 >
 
@@ -96,7 +96,7 @@
 
 8. Upload sketch
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. Do not use USB-C to USB-C to power the motherboard. Please use USB-A to USB-C to power the motherboard. The USB-C port on the Apple computer cannot directly power the motherboard.
 > 2. Unable to upload any code? Please see the FAQ below
@@ -160,7 +160,7 @@
 * Peripheral power control pin. When using SD or modem, this GPIO must be set to high level, otherwise these functions cannot be used.
 * ESP32 models GPIO33 and above can only be set as input, not output
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > ESP32 version Since the SD card uses IO2 as CS, you cannot upload software in the Arduino IDE when you insert the SD card, so you must remove the SD card when uploading new code
 >
 > GPIO4(PWRKEY),GPIO26(TX),GPIO27(RX), is exposed on the header pins. Do not connect any wires to the GPIO4 position on the header pins; keep it unconnected.
@@ -178,7 +178,7 @@
 
 | Features                        | Details |
 | ------------------------------- | ------- |
-| 🔗USB-C Input Voltage            | 5V      |
+| USB-C Input Voltage            | 5V      |
 | ⚡Solar Input Voltage            | 5~6V    |
 | ⚡USB-C/Solar Charge Max Current | 500mA   |
 | 🔋Battery Voltage                | 3.7V    |
@@ -186,14 +186,14 @@
 | 📍**VBUS** ( Pin header)         | 5V      |
 | 📍**VBAT** ( Pin header)         | 4.2V    |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > Do not use or charge LiFePO4 batteries, or any battery with a full-charge voltage other than 4.2 V, in this device. This device supports only single-cell rechargeable Li-ion/LiPo batteries with a 4.2 V full-charge voltage.
 >
 > The Solar interface and the USB-C port can both be present; the motherboard will prioritize the USB connection for power supply.
 >
 
-> \[!TIP]
+> [!TIP]
 >
 > 1. The onboard JST2.0 interface is only used to connect the solar panel to charge the battery, and cannot provide power to the board from this interface
 > 2. It is recommended to use a solar panel with an output voltage of 6V or 5V and a power of about 5-10W. Solar energy can only charge the battery. Without the battery, the panel cannot supply power.
@@ -214,7 +214,7 @@
 | Over-Discharge Current  | 3A         |
 | ChipName                | [DW01V][2] |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > The board may reset and restart the device when switching between USB and battery. This is normal, as the board does not have a seamless power switching solution.
 >

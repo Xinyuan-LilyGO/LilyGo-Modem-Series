@@ -21,7 +21,7 @@
 
 - [SIM7670G UpgradeTools](https://drive.google.com/file/d/19M-_COv_gkZ9KBwzqfWTWWJSYUEjOK8-/view?usp=sharing)
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > **Please do not use older versions of Flash Tools, as they are unable to select the port on some computers.**
 >
 > **If using an older version of FlashTools, do not select "Erase All," otherwise it will cause RF loss and render the modem inoperable. LilyGo does not recommend using older versions of FlashTools.**
@@ -40,7 +40,7 @@
 - [🟡2388B04SIM767XM5A_M_SIM7670G-MNGV_V202250121 No Test](https://drive.google.com/file/d/1VCdWaWFyk2PfM0WGyceXML_7lgFYbyWe/view?usp=sharing)
 - [🔴2397B01SIM767XM5A_M_SIM7670G-MNGV_V202260204 Not recommended to use it](https://drive.google.com/file/d/149J1sh5L-iGmuGjyTjAG6a75QdGARiro/view?usp=sharing)
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > Note: If the software update doesn't occur within the specified time, the modem will automatically exit update mode. At this point, you need to press and hold the modem's BOOT button to enter download mode again.
 >

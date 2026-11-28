@@ -37,7 +37,7 @@
 | A7670G-LABE     | ❌   | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66 LTE-TDD:B34/B38/B39/B40/B41 GSM:850/900/1800/1900 |
 | A7670E-LASE     | ❌   | ✅          | ✅   | LTE-FDD:B1/B3/B5/B7/B8/B20  GSM:900/1800                                                                           |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > 如何检查模块的具体型号版本？发送 AT+SIMCOMATI 可以返回使用的固件版本和硬件版本。
 >
 > 请注意，GNSS IPEX 天线连接器是否在 PCB 上取决于实际的模块版本。 The A7670G modem does not have internal GPS functionality, regardless of whether GPS is included in your order. If you purchased the A7670G with GPS, you will need to use an external GPS module.
@@ -104,7 +104,7 @@
 
 7. 上传 sketch
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. 无法上传任何代码？请查看下方的常见问题
 > 2. 打开 Arduino IDE 时，会提示有新的库可以更新。请点击不更新。更新后无法保证能够编译、运行等。请确保开发板正常运行后再决定是否更新。要知道由于库的差异，更新后可能会出现问题，或者默认配置（如 TinyGSM）将被覆盖。
@@ -151,7 +151,7 @@
 | Default SDA       | 3                    | ✅️    |
 | Default SCL       | 2                    | ✅️    |
 
-> \[!TIP]
+> [!TIP]
 >
 > [ESP32-S3 Consolidated Pin Overview](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf)
 >
@@ -199,8 +199,8 @@ The power-on sequence is: power on all cameras -> power off all cameras -> delay
 
 | 特性                        | 详情   |
 | ------------------------------- | --------- |
-| 🔗USB-C input voltage range      | 4.5V~5.5V |
-| 🔗VBUS Pin input voltage range   | 4.5V~5.5V |
+| USB-C input voltage range      | 4.5V~5.5V |
+| VBUS Pin input voltage range   | 4.5V~5.5V |
 | ⚡太阳能输入电压            | 5 ~ 6V    |
 | ⚡USB-C/太阳能充电最大电流 | 500mA     |
 | 🔋电池电压                | 3.7V      |
@@ -209,7 +209,7 @@ The power-on sequence is: power on all cameras -> power off all cameras -> delay
 | 📍**VBUS** ( 排针)         | 5V        |
 | 📍**VBAT** ( 排针)         | 4.2V      |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 请勿在本设备中使用或充电磷酸铁锂（LiFePO4）电池，或任何充满电压不是 4.2 V 的电池；本设备仅支持充满电压为 4.2 V 的单节可充电锂离子/锂聚合物电池。
 >
@@ -217,7 +217,7 @@ The power-on sequence is: power on all cameras -> power off all cameras -> delay
 * 电池供电的最低电压取决于电池的放电能力。使用稳压器测试的最低供电电压可低至 2.7V（由于稳压器的低压稳定性）
 * VBUS 引脚与 USB-C 端口在同一条线上。连接 USB-C 时，VBUS 引脚也会有电压。VBUS 引脚只能用于外部电源输入，不会向外供电。
 
-> \[!TIP]
+> [!TIP]
 >
 > 1. 板载 JST2.0 接口仅用于连接太阳能板为电池充电，不能通过此接口为开发板供电
 > 2. 建议使用输出电压为 6V 或 5V、功率约 5-10W 的太阳能板。太阳能只能为电池充电。没有电池时，太阳能板无法供电。
@@ -239,7 +239,7 @@ The power-on sequence is: power on all cameras -> power off all cameras -> delay
 | 过放电流  | 4.6A     |
 | Short-Circuit Current   | 2 × 4.6A |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > 请注意，连接 18650 电池时开发板不会开机。要激活电池供电，可以使用以下方法激活 BMS。
 >
 > 方法：插入标记为 ESP-USB 的 USB-C 端口。请注意，Modem-USB 端口不会为开发板供电或充电。

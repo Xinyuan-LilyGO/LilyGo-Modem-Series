@@ -19,7 +19,7 @@
 - [Tools and files for backing up and restoring QCN](https://drive.google.com/drive/folders/10Fik8zT4UFX1dmCLbZ0GkgIIsxu356QT)
 - [SIM7000 FlashTools v1.4.3](https://drive.google.com/file/d/1-ADY7_fbXehiQBJZhwp7Kht-ZQpFE1np/view?usp=sharing)
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > Note: The recommended upgrade tool version is v1.5.8. Other versions are not recommended as they may cause loss of qcn.
 >

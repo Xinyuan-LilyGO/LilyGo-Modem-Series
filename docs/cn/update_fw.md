@@ -19,7 +19,7 @@
 
 ## 烧录工具
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > [A76XX_A79XX_MADL V1.13 Only for Update] 存在 BUG，请勿使用此工具，请使用 V1.32 版本的升级工具
 >
 > 升级前，请发送 "AT+SIMCOMATI" 检查硬件版本。如果写入错误版本的固件，可能会损坏调制解调器。
@@ -107,7 +107,7 @@
 * [A7608SA-H A50C4B11V01A7600M7_A7608SA-H_V102220719](https://drive.google.com/file/d/1ktLzCjnd0TXzbiythU1EaWVkAokXzkf9/view?usp=sharing)
 * [A7608SA-H A50C4B13A7600M7_A7608SA-H_V102240329](https://drive.google.com/file/d/1-LsgDug-Zz_0kU96HlCGtfks3ruvjcQb/view?usp=sharing)
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > A7608 系列在引导模式下需要安装专用驱动程序；请参见 [此处](https://github.com/Xinyuan-LilyGO/LilyGo-Modem-Series/issues/405#issuecomment-3575374939)
 >
@@ -117,7 +117,7 @@
 
 **请将调制解调器上二维码中的信息提供给 LilyGo 以确认固件版本。**
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > 进入升级模式的步骤
 >
 > 1. 按住靠近调制解调器的 SBOOT 按钮，不要松开。

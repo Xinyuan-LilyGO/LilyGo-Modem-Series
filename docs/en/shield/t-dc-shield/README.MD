@@ -15,7 +15,7 @@
   <img src="../../../../images/product/png/H812-DC-Shield.png" alt="t-bat" width="480"/>
 </div>
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > The T-SimDcShield was designed for multi-SIM motherboard compatibility. Currently, the version sold only supports direct use with Standard-Series motherboards and does not differentiate between Motherdem models. For other motherboards, the rear resistors must be modified for compatibility.
 
 ### I2C
@@ -70,7 +70,7 @@ Connector interface type: XH 2.54-4P
 | MicroUSB/Solar Charge Max Current      | Determined by the base plate |
 | Battery Protector                      | Determined by the base plate |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > Do not use or charge LiFePO4 batteries, or any battery with a full-charge voltage other than 4.2 V, in this device. This device supports only single-cell rechargeable Li-ion/LiPo batteries with a 4.2 V full-charge voltage.
 

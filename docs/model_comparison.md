@@ -21,7 +21,7 @@
 | T-SIM7080G-S3<br>-**Standard** | ESP32-S3-WROOM-1(NR16R2) | ✅     | ✅                                  | ✅                           | ❌           | ✅           | ✅   | ✅                   | N.A                   | ✅                 |
 | T-SIM7600G-S3<br>-**Standard** | ESP32-S3-WROOM-1(NR16R2) | ✅     | ✅                                  | ❌                           | ❌           | ✅           | ✅   | ✅                   | N.A                   | ✅                 |
 
-- ESP32-WROVER-B(N4R8): 4MB Flash , 8MB PSRAM
+- ESP32-WROVER-E(N4R8): 4MB Flash , 8MB PSRAM(Quad SPI)
 - ESP32-S3-WROOM-1(N16R8): 16MB Flash , 8MB PSRAM(Octal SPI)
 - ESP32-S3-WROOM-1(N16R2): 16MB Flash , 2MB PSRAM(Quad SPI)
 - The deep sleep current test record can be found in [DeepSleep.ino](../examples/DeepSleep/DeepSleep.ino)

@@ -12,7 +12,7 @@
 
 * The SimShield is an expansion board for the Sim series that includes three-way current detection, LoRa transceiver, and wide-range DC input. It supports the full range of LilyGo T-Sim expansion boards.
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > Warning: Jumper caps and DIP switches must be checked when power is on.
 > Risk of damage if wrong selection is made
@@ -29,7 +29,7 @@
 | ⚡+5V                                    | The maximum current can be 2A |
 | ⚡+3V3                                   | Provided by the motherboard   |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > Do not use or charge LiFePO4 batteries, or any battery with a full-charge voltage other than 4.2 V, in this device. This device supports only single-cell rechargeable Li-ion/LiPo batteries with a 4.2 V full-charge voltage.
 
@@ -49,7 +49,7 @@
 2. [A7608X-ESP32 Version](https://lilygo.cc/products/t-a7608e-h?variant=43275846090933)
 3. [A7670X-ESP32 Version](https://lilygo.cc/products/t-sim-a7670e?_pos=1&_sid=f2986df37&_ss=r&variant=42534734495925)
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > A7670X/A7608X motherboards, resistors need to be removed to use SimShield. Please refer to this link for instructions on [How to remove resistors](https://github.com/Xinyuan-LilyGO/LilyGo-Modem-Series/issues/160#issuecomment-2409860411)
 >
@@ -81,7 +81,7 @@
 2. **J21** short **RP2** -> **5V**
 3. **SW3** is turned to **ON**, and the remaining **SW1, SW2, and SW4** must not be in the ON position.
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > The SIM7600 pin header is 15 pins, and the insertion position must be where the arrow points.
 >
 
@@ -106,7 +106,7 @@
 | SIMSHIELD_SDA        | 21   |                    |
 | SIMSHIELD_SCL        | 22   |                    |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > The SIM7600 DTR (IO32), STATUS (IO34), and ON BOARD LED (IO12) have been reassigned to SimShield. Please do not use these three GPIOs for other purposes.
 >
@@ -178,7 +178,7 @@
 2. **J21** not connected to any
 3. **SW4** is turned to **ON**, and the remaining **SW1, SW2, and SW3** must not be in the ON position.
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. The SIM7080G-ESP32S3 version does not expose the battery external pin. The battery external function of SimShield cannot be used. The positive pole of the 18650 battery holder needs to be welded to the left pin.In the picture, +BAT points to the welding direction of the positive pole of the battery.
 >

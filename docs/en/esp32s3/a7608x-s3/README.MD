@@ -85,7 +85,7 @@
 
 7. Upload sketch
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. Unable to upload any code? Please see the FAQ below
 > 2. When opening the Arduino IDE, you will be prompted that there are new libraries that can be updated. Please do not click update. There is no guarantee that it can be compiled, run, etc. after the update. Make sure that the board is running normally before deciding whether to update. You have to Know that problems may occur after updating due to library differences, or the default configuration (such as TinyGSM) will be overwritten.
@@ -109,7 +109,7 @@
 | SD CS           | 13           | ❌    |
 | GPS Enabled     | Modem AUXVDD | ❌    |
 
-> \[!TIP]
+> [!TIP]
 >
 > [ESP32-S3 Consolidated Pin Overview](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf)
 >
@@ -124,7 +124,7 @@
 
 | Features                        | Details             |
 | ------------------------------- | ------------------- |
-| 🔗USB-C Input Voltage            | 5V                  |
+| USB-C Input Voltage            | 5V                  |
 | ⚡Solar Input Voltage            | 5~6V                |
 | ⚡USB-C/Solar Charge Max Current | 500mA               |
 | 🔋Battery Voltage                | 3.7V                |
@@ -132,14 +132,14 @@
 | 📍**VBUS** ( Pin header)         | 5V                  |
 | 📍**VBAT** ( Pin header)         | 4.2V                |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > Do not use or charge LiFePO4 batteries, or any battery with a full-charge voltage other than 4.2 V, in this device. This device supports only single-cell rechargeable Li-ion/LiPo batteries with a 4.2 V full-charge voltage.
 >
 > The Solar interface and the USB-C port can both be present; the motherboard will prioritize the USB connection for power supply.
 >
 
-> \[!TIP]
+> [!TIP]
 >
 > 1. The onboard JST2.0 interface is only used to connect the solar panel to charge the battery, and cannot provide power to the board from this interface
 > 2. It is recommended to use a solar panel with an output voltage of 6V or 5V and a power of about 5-10W. Solar energy can only charge the battery. Without the battery, the panel cannot supply power.
@@ -160,7 +160,7 @@
 | Over-Discharge Current  | 3A         |
 | ChipName                | [DW06D][2] |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > The board may reset and restart the device when switching between USB and battery. This is normal, as the board does not have a seamless power switching solution.
 >

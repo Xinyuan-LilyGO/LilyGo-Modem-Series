@@ -14,7 +14,7 @@
 
 * SimShield 是 Sim 系列的扩展板，包含三路电流检测、LoRa 收发器和宽范围直流输入。它支持全系列 LilyGo T-Sim 扩展板。
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 警告：上电时必须检查跳线帽和拨码开关。
 > 选择错误可能导致损坏
@@ -31,7 +31,7 @@
 | ⚡+5V                                | 最大电流可达 2A            |
 | ⚡+3V3                               | 由主板提供                 |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 请勿在本设备中使用或充电磷酸铁锂（LiFePO4）电池，或任何充满电压不是 4.2 V 的电池；本设备仅支持充满电压为 4.2 V 的单节可充电锂离子/锂聚合物电池。
 
@@ -51,7 +51,7 @@
 2. [A7608X-ESP32 版本](https://lilygo.cc/products/t-a7608e-h?variant=43275846090933)
 3. [A7670X-ESP32 版本](https://lilygo.cc/products/t-sim-a7670e?_pos=1&_sid=f2986df37&_ss=r&variant=42534734495925)
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > A7670X/A7608X 主板需要拆除电阻才能使用 SimShield。请参阅此链接了解[如何拆除电阻](https://github.com/Xinyuan-LilyGO/LilyGo-Modem-Series/issues/160#issuecomment-2409860411)
 >
@@ -83,7 +83,7 @@
 2. **J21** 短接 **RP2** -> **5V**
 3. **SW3** 拨到 **ON**，其余 **SW1、SW2 和 SW4** 不得处于 ON 位置。
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > SIM7600 排针为 15 针，插入位置必须在箭头所指处。
 >
 
@@ -108,7 +108,7 @@
 | SIMSHIELD_SDA        | 21   |                      |
 | SIMSHIELD_SCL        | 22   |                      |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > SIM7600 的 DTR (IO32)、STATUS (IO34) 和 ON BOARD LED (IO12) 已重新分配给 SimShield。请不要将这三个 GPIO 用于其他用途。
 >
@@ -180,7 +180,7 @@
 2. **J21** 不连接
 3. **SW4** 拨到 **ON**，其余 **SW1、SW2 和 SW3** 不得处于 ON 位置。
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. SIM7080G-ESP32S3 版本未引出电池外部引脚。SimShield 的电池外部功能无法使用。18650 电池座的正极需要焊接至左侧引脚。图片中 +BAT 指向电池正极的焊接方向。
 >

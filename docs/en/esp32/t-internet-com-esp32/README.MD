@@ -16,11 +16,11 @@
 
 ### Product
 
-| Product                                     | SOC            | Flash          | PSRAM         |
-| ------------------------------------------- | -------------- | -------------- | ------------- |
-| [T-Internet-COM Main board][1] | ESP32-WROVER-E | 16MB(Quad-SPI) | 8MB(Quad-SPI) |
+| Product                        | SOC            | Flash         | PSRAM         |
+| ------------------------------ | -------------- | ------------- | ------------- |
+| [T-Internet-COM Main board][1] | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) |
 
-[1]: https://lilygo.cc/products/a-t-pcie?variant=43043718725813
+[1]: https://lilygo.cc/products/t-internet-com
 
 ### PlatformIO Quick Start
 
@@ -84,7 +84,7 @@
 
 8. Upload sketch
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. Unable to upload any code? Please see the FAQ below
 > 2. When opening the Arduino IDE, you will be prompted that there are new libraries that can be updated. Please do not click update. There is no guarantee that it can be compiled, run, etc. after the update. Make sure that the board is running normally before deciding whether to update. You have to Know that problems may occur after updating due to library differences, or the default configuration (such as TinyGSM) will be overwritten.
@@ -111,8 +111,8 @@
 
 | Features             | Details |
 | -------------------- | ------- |
-| 🔗USB-C Input Voltage | 5V      |
-| 🔗DC Input Voltage    | 5~12V   |
+| USB-C Input Voltage | 5V      |
+| DC Input Voltage    | 5~12V   |
 
 ### Button Description
 

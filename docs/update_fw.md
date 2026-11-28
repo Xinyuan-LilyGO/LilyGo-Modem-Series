@@ -19,7 +19,7 @@
 
 ## FlashTools
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > [A76XX_A79XX_MADL V1.13 Only for Update] HAS BUG DON'T USE THIS TOOL ,PLEASE USE V1.32 VERSION UPDATE TOOLS
 >
 > Before upgrading, please send "AT+SIMCOMATI" to check the hardware version. If the wrong version of firmware is written, the modem may be damaged.
@@ -115,7 +115,7 @@ See [LilyGo SIM7670G Upgrade Guide](./en/upgrade/sim7670g/sim7670g_upgrade.md)
 * [A7608SA-H A50C4B11V01A7600M7_A7608SA-H_V102220719](https://drive.google.com/file/d/1ktLzCjnd0TXzbiythU1EaWVkAokXzkf9/view?usp=sharing)
 * [A7608SA-H A50C4B13A7600M7_A7608SA-H_V102240329](https://drive.google.com/file/d/1-LsgDug-Zz_0kU96HlCGtfks3ruvjcQb/view?usp=sharing)
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > The A7608 series requires a dedicated driver to be installed in boot mode; please see [here](https://github.com/Xinyuan-LilyGO/LilyGo-Modem-Series/issues/405#issuecomment-3575374939)
 >
@@ -125,7 +125,7 @@ See [LilyGo SIM7670G Upgrade Guide](./en/upgrade/sim7670g/sim7670g_upgrade.md)
 
 **Please provide the information in the QR code on the modem to LilyGo to confirm the firmware version.**
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 > Steps to enter upgrade mode
 >
 > 1. Press and hold the SBOOT button close to the modem and do not release it.

@@ -32,7 +32,7 @@
 | T-SIM7080G-ESP32S3 (PMU Version) | ❌   |
 | T-A7670G+L76K-ESP32 Version      | ❌   |
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > Note: When using an external XT30 connector(DC) for power, do not plug in the USB-C port. Similarly, when using USB-C for power, do not connect an external XT30 connector(DC) for power.
 >

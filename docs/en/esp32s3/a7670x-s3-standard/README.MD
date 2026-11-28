@@ -207,8 +207,8 @@ The power-on sequence is: power on all cameras -> power off all cameras -> delay
 
 | Features                        | Details                                                  |
 | ------------------------------- | -------------------------------------------------------- |
-| 🔗USB-C input voltage range      | 4.5V~5.5V                                                |
-| 🔗VBUS Pin input voltage range   | 4.5V~5.5V                                                |
+| USB-C input voltage range      | 4.5V~5.5V                                                |
+| VBUS Pin input voltage range   | 4.5V~5.5V                                                |
 | ⚡Solar Input Voltage            | 5 ~ 6V                                                   |
 | ⚡USB-C/Solar Charge Max Current | 500mA                                                    |
 | 🔋Battery Voltage                | 3.7V                                                     |

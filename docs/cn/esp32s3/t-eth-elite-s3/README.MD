@@ -78,7 +78,7 @@
 
 7. 上传 sketch
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 1. 无法上传任何代码？请查看下方的常见问题
 > 2. 打开 Arduino IDE 时，会提示有新的库可以更新。请点击不更新。更新后无法保证能够编译、运行等。请确保开发板正常运行后再决定是否更新。要知道由于库的差异，更新后可能会出现问题，或者默认配置（如 TinyGSM）将被覆盖。
@@ -109,7 +109,7 @@
 | ETH RESET    | NC       | ❌    |
 | Board LED    | 38       | ❌    |
 
-> \[!TIP]
+> [!TIP]
 >
 > [ESP32-S3 Consolidated Pin Overview](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf)
 >
@@ -124,8 +124,8 @@
 
 | 特性             | 详情                     |
 | -------------------- | --------------------------- |
-| 🔗USB-C 输入电压 | 5V                          |
-| 🔗POE                 | Class 0/IEEE 802.3AF/36~57V |
+| USB-C 输入电压 | 5V                          |
+| POE                 | Class 0/IEEE 802.3AF/36~57V |
 
 ### 按钮说明
 

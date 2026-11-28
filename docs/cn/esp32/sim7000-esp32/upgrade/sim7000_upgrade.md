@@ -21,7 +21,7 @@
 - [备份和恢复 QCN 的工具和文件](https://drive.google.com/drive/folders/10Fik8zT4UFX1dmCLbZ0GkgIIsxu356QT)
 - [SIM7000 刷机工具 v1.4.3](https://drive.google.com/file/d/1-ADY7_fbXehiQBJZhwp7Kht-ZQpFE1np/view?usp=sharing)
 
-> \[!IMPORTANT]
+> [!IMPORTANT]
 >
 > 注意：推荐使用 v1.5.8 版本的升级工具。不推荐使用其他版本，因为它们可能导致 qcn 丢失。
 >
