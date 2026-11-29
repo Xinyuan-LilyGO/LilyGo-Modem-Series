@@ -16,17 +16,24 @@
 
 ### Product
 
-| Product               | SOC            | Flash         | PSRAM         |
-| --------------------- | -------------- | ------------- | ------------- |
-| [T-SIM7600X ESP32][1] | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) |
+| SKU  | Product                    | SOC            | Flash          | PSRAM         | Audio Codec |
+| ---- | -------------------------- | -------------- | -------------- | ------------- | ----------- |
+| Q210 | [T-SIM7600E-H ESP32][1]    | ESP32-WROVER-E | 4MB(Quad-SPI)  | 8MB(Quad-SPI) | ❌           |
+| Q342 | [T-SIM7600E-H ESP32][1]    | ESP32-WROVER-E | 4MB(Quad-SPI)  | 8MB(Quad-SPI) | ✅           |
+| Q190 | [T-SIM7600G-H R2 ESP32][1] | ESP32-WROVER-E | 4MB(Quad-SPI)  | 8MB(Quad-SPI) | ❌           |
+| Q387 | [T-SIM7600G-H R2 ESP32][1] | ESP32-WROVER-E | 16MB(Quad-SPI) | 8MB(Quad-SPI) | ❌           |
+| Q427 | [T-SIM7600G-H R2 ESP32][1] | ESP32-WROVER-E | 16MB(Quad-SPI) | 8MB(Quad-SPI) | ✅           |
+| Q197 | [T-SIM7600E-L1 ESP32][1]   | ESP32-WROVER-E | 4MB(Quad-SPI)  | 8MB(Quad-SPI) | ❌           |
 
-[1]: https://lilygo.cc/products/t-SIM7600
+[1]: https://lilygo.cc/products/t-sim7600
 
 ### Modem differences
 
 | Model         | GPS | Phone Call | SMS | Frequency band                                                                                                                                     |
 | ------------- | --- | ---------- | --- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | SIM7600G-H R2 | ✅   | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66 LTE-TDD:B34/B38/B39/B40/B41 WCDMA:B1/B2/B4/B5/B6/B8/B19  GSM:850/900/1800/1900MHz |
+| SIM7600E-H    | ✅   | ✅          | ✅   | LTE-FDD:B1/B3/B5/B7/B8/B20 LTE-TDD:B38/B40/B41 WCDMA:B1/B5/B8 GSM:900/1800MHz                                                                      |
+| SIM7600E-L1   | ✅   | ✅          | ✅   | LTE-FDD:B1/B3/B5/B7/B8/B20 LTE-TDD:B38/B40/B41 WCDMA:B1/B5/B8 GSM:900/1800MHz                                                                      |
 
 * The voice call version requires the purchase of the version with an audio decoder; otherwise, voice calls are not possible.
 
@@ -176,15 +183,15 @@
 
 ### ⚡ Electrical parameters
 
-| Features                        | Details |
-| ------------------------------- | ------- |
-| USB-C Input Voltage            | 5V      |
-| ⚡Solar Input Voltage            | 5~6V    |
-| ⚡USB-C/Solar Charge Max Current | 500mA   |
-| 🔋Battery Voltage                | 3.7V    |
+| Features                        | Details                                                  |
+| ------------------------------- | -------------------------------------------------------- |
+| USB-C Input Voltage             | 5V                                                       |
+| ⚡Solar Input Voltage            | 5~6V                                                     |
+| ⚡USB-C/Solar Charge Max Current | 500mA                                                    |
+| 🔋Battery Voltage                | 3.7V                                                     |
 | 🔋Battery Type                   | Single-cell rechargeable Li-ion/LiPo (4.2 V full-charge) |
-| 📍**VBUS** ( Pin header)         | 5V      |
-| 📍**VBAT** ( Pin header)         | 4.2V    |
+| 📍**VBUS** ( Pin header)         | 5V                                                       |
+| 📍**VBAT** ( Pin header)         | 4.2V                                                     |
 
 > [!IMPORTANT]
 >

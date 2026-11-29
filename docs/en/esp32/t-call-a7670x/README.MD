@@ -16,11 +16,11 @@
 
 ### Product
 
-| Product                   | SOC            | Flash         | PSRAM         |
-| ------------------------- | -------------- | ------------- | ------------- |
-| [T-Call A7670E ESP32][1]  | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) |
-| [T-Call A7670SA ESP32][1] | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) |
-| [T-Call A7670G ESP32][1]  | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) |
+| SKU    | Product                   | SOC            | Flash         | PSRAM         | GPS |
+| ------ | ------------------------- | -------------- | ------------- | ------------- | --- |
+| H700   | [T-Call A7670E ESP32][1]  | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) | ❌   |
+| H700-A | [T-Call A7670SA ESP32][1] | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) | ✅   |
+| x      | [T-Call A7670G ESP32][1]  | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) | ❌   |
 
 [1]: https://www.lilygo.cc/products/t-call-v1-4
 
@@ -134,8 +134,8 @@
 
 ### ⚡ Electrical parameters
 
-| Features             | Details |
-| -------------------- | ------- |
+| Features            | Details |
+| ------------------- | ------- |
 | USB-C Input Voltage | 5V      |
 
 > [!TIP]
