@@ -12,6 +12,16 @@
 
 [![PlatformIO CI](https://github.com/Xinyuan-LilyGO/LilyGo-Modem-Series/actions/workflows/platformio.yml/badge.svg)](https://github.com/Xinyuan-LilyGO/LilyGo-Modem-Series/actions/workflows/platformio.yml)
 
+<div align="center">
+
+<h2>Board Selector</h2>
+
+<p>Find the right LilyGo modem board before starting your build. Compare cellular standards and bands, regional compatibility, ESP32 configurations, GNSS, voice and SMS support, available GPIO, power input, battery charging, and other production-relevant features.</p>
+
+<a href="https://xinyuan-lilygo.github.io/LilyGo-Modem-Series/board-selector/"><img src="https://img.shields.io/badge/Open_Board_Selector-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="Open LilyGo Board Selector"/></a>
+
+</div>
+
 # News
 
 - 2025/09/19 : Added SIM7070G support, compatible with SIM7080G

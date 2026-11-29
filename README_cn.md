@@ -12,6 +12,18 @@
 
 [![PlatformIO CI](https://github.com/Xinyuan-LilyGO/LilyGo-Modem-Series/actions/workflows/platformio.yml/badge.svg)](https://github.com/Xinyuan-LilyGO/LilyGo-Modem-Series/actions/workflows/platformio.yml)
 
+<div align="center">
+
+<h2>开发板选型工具</h2>
+
+<p>在开始开发前快速选择合适的 LilyGo 蜂窝通信开发板。可集中对比网络制式与频段、适用地区、ESP32 配置、GNSS、语音与 SMS、可用 GPIO、供电范围、电池充电及其他量产相关功能。</p>
+
+<a href="https://xinyuan-lilygo.github.io/LilyGo-Modem-Series/board-selector/"><img src="https://img.shields.io/badge/%E6%89%93%E5%BC%80%E5%BC%80%E5%8F%91%E6%9D%BF%E9%80%89%E5%9E%8B%E5%B7%A5%E5%85%B7-0969DA?style=for-the-badge&logo=github&logoColor=white" alt="打开 LilyGo 开发板选型工具"/></a>
+
+
+
+</div>
+
 # 最新动态
 
 - 2025/09/19：新增 SIM7070G 支持，兼容 SIM7080G
@@ -21,7 +33,7 @@
 - 2025/07/09：完成 SIM7600 系列支持
 - 示例中使用的 TinyGSM 为 [fork 版本](https://github.com/lewisxhe/TinyGSM)，用于支持 A7670、A7608、SIM7672G、SIM7670G。如使用主线版本，编译将无法正常进行。
 
-> \[!IMPORTANT\]
+> [!IMPORTANT]
 > 如遇问题，请先检查模块固件是否为最新版本，然后在 [issues](https://github.com/Xinyuan-LilyGO/LilyGo-Modem-Series/issues) 中搜索是否有类似问题。
 >
 
