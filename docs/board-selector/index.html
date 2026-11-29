@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find the right LilyGo cellular development board by modem, connectivity and hardware requirements.">
+  <title>LilyGo modem board selector</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="LilyGo board selector home">
+      <span>LILYGO<span class="brand-dot">.</span></span>
+    </a>
+    <div class="header-actions">
+      <div class="language-switcher" role="group" aria-label="Language">
+        <button type="button" data-language="en" class="active">EN</button>
+        <button type="button" data-language="zh">中文</button>
+        <button type="button" data-language="ja">日本語</button>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Use dark mode" title="Use dark mode"><span aria-hidden="true">☾</span></button>
+      <a class="header-link" href="https://github.com/Xinyuan-LilyGO/LilyGo-Modem-Series" target="_blank" rel="noreferrer"><span data-i18n="openGithub">Open GitHub</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="heroEyebrow">LilyGo modem series</span></p>
+        <h1><span data-i18n="heroTitle">Find the board</span><br><em data-i18n="heroEmphasis">that fits your build.</em></h1>
+        <p class="hero-intro" data-i18n="heroIntro">Compare cellular modules, ESP32 platforms and field-ready features in one place. Start with what your project needs.</p>
+        <div class="hero-stats" aria-label="catalog summary">
+          <span><strong id="hero-count">46</strong> <span data-i18n="boards">boards</span></span>
+          <span><strong id="modem-family-count">9</strong> <span data-i18n="modemFamilies">modem families</span></span>
+          <span><strong id="platform-count">3</strong> <span data-i18n="mcuPlatforms">platform types</span></span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="signal signal-one"></div><div class="signal signal-two"></div><div class="signal signal-three"></div>
+        <div class="hero-board"><div class="hero-board-label">ESP32-S3</div><div class="hero-board-chip"></div><div class="hero-board-port"></div><div class="hero-board-pin pin-a"></div><div class="hero-board-pin pin-b"></div><div class="hero-board-pin pin-c"></div></div>
+        <span class="hero-art-note">CELLULAR<br>CONNECTED</span>
+      </div>
+    </section>
+
+    <section class="selector-shell" aria-label="Board selector">
+      <aside class="filters-panel">
+        <div class="filter-heading">
+          <div><p class="eyebrow" data-i18n="stepFilter">01 / Narrow it down</p><h2 data-i18n="buildBrief">Build your brief</h2></div>
+          <button class="text-button" id="clear-filters" type="button" data-i18n="clearAll">Clear all</button>
+        </div>
+        <label class="search-box" for="search-input"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Search board or modem" autocomplete="off"></label>
+
+        <fieldset class="filter-group">
+          <legend data-i18n="series">Series</legend>
+          <label class="check-row"><input type="checkbox" name="series" value="Standard Series"><span class="fake-check"></span><span>Standard Series</span><small id="series-count-standard">10</small></label>
+          <label class="check-row"><input type="checkbox" name="series" value="Classic ESP32"><span class="fake-check"></span><span>Classic ESP32</span><small id="series-count-classic">16</small></label>
+          <label class="check-row"><input type="checkbox" name="series" value="ESP32-S3"><span class="fake-check"></span><span>ESP32-S3</span><small id="series-count-s3">5</small></label>
+          <label class="check-row"><input type="checkbox" name="series" value="ESP32 modular"><span class="fake-check"></span><span>ESP32 modular</span><small id="series-count-modular">2</small></label>
+          <label class="check-row"><input type="checkbox" name="series" value="PCIe modem"><span class="fake-check"></span><span>PCIe modem cards</span><small id="series-count-pcie">13</small></label>
+        </fieldset>
+
+        <fieldset class="filter-group country-filter">
+          <legend data-i18n="countryRegion">Country / region</legend>
+          <label class="check-row"><input type="checkbox" name="country" value="global"><span class="fake-check"></span><span>Global coverage</span></label>
+          <label class="check-row"><input type="checkbox" name="country" value="china"><span class="fake-check"></span><span>China</span></label>
+          <label class="check-row"><input type="checkbox" name="country" value="us"><span class="fake-check"></span><span>United States</span></label>
+          <label class="check-row"><input type="checkbox" name="country" value="canada"><span class="fake-check"></span><span>Canada</span></label>
+          <label class="check-row"><input type="checkbox" name="country" value="europe"><span class="fake-check"></span><span>Europe</span></label>
+          <label class="check-row"><input type="checkbox" name="country" value="south-korea"><span class="fake-check"></span><span>South Korea</span></label>
+          <label class="check-row"><input type="checkbox" name="country" value="thailand"><span class="fake-check"></span><span>Thailand</span></label>
+          <label class="check-row"><input type="checkbox" name="country" value="japan"><span class="fake-check"></span><span>Japan</span></label>
+          <label class="check-row"><input type="checkbox" name="country" value="australia"><span class="fake-check"></span><span>Australia</span></label>
+          <label class="check-row"><input type="checkbox" name="country" value="new-zealand"><span class="fake-check"></span><span>New Zealand</span></label>
+          <label class="check-row"><input type="checkbox" name="country" value="south-america"><span class="fake-check"></span><span>South America</span></label>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend data-i18n="cellularNeed">Cellular need</legend>
+          <label class="check-row"><input type="checkbox" name="need" value="voice"><span class="fake-check"></span><span>Voice calls</span></label>
+          <label class="check-row"><input type="checkbox" name="need" value="gnss"><span class="fake-check"></span><span>Built-in GNSS</span></label>
+          <label class="check-row"><input type="checkbox" name="need" value="catm"><span class="fake-check"></span><span>Cat-M / NB-IoT</span></label>
+          <label class="check-row"><input type="checkbox" name="need" value="global"><span class="fake-check"></span><span>Global LTE bands</span></label>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend data-i18n="networkProfile">Network speed / profile</legend>
+          <label class="check-row"><input type="checkbox" name="network" value="GSM/GPRS 2G"><span class="fake-check"></span><span>GSM/GPRS 2G</span></label>
+          <label class="check-row"><input type="checkbox" name="network" value="LTE Cat 1/GSM"><span class="fake-check"></span><span>LTE Cat 1 / GSM</span></label>
+          <label class="check-row"><input type="checkbox" name="network" value="LTE Cat 1"><span class="fake-check"></span><span>LTE Cat 1</span></label>
+          <label class="check-row"><input type="checkbox" name="network" value="NB-IOT Cat-M"><span class="fake-check"></span><span>NB-IOT Cat-M</span></label>
+          <label class="check-row"><input type="checkbox" name="network" value="LTE Cat 4"><span class="fake-check"></span><span>LTE Cat 4</span></label>
+          <label class="check-row"><input type="checkbox" name="network" value="Modular / PCIe"><span class="fake-check"></span><span>Modular / PCIe</span></label>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend data-i18n="onboardFeatures">On-board features</legend>
+          <label class="check-row"><input type="checkbox" name="feature" value="qwiic"><span class="fake-check"></span><span>QWIIC interface</span></label>
+          <label class="check-row"><input type="checkbox" name="feature" value="esim"><span class="fake-check"></span><span>eSIM pad</span></label>
+          <label class="check-row"><input type="checkbox" name="feature" value="camera"><span class="fake-check"></span><span>Camera interface</span></label>
+        </fieldset>
+
+        <div class="filter-note"><span class="note-icon">i</span><p data-i18n="regionNotice">Regional fit follows the module band profile. Confirm local carrier bands before ordering.</p></div>
+      </aside>
+
+      <div class="results-panel">
+        <div class="results-toolbar">
+          <div><p class="eyebrow" data-i18n="stepShortlist">02 / Your shortlist</p><h2><span id="result-count">46</span> <span data-i18n="boardsMatch">boards match</span></h2></div>
+          <label class="sort-select"><span data-i18n="sortBy">Sort by</span> <select id="sort-select"><option value="recommended" data-i18n="recommended">Recommended</option><option value="name" data-i18n="boardName">Board name</option><option value="modem" data-i18n="modemFamily">Modem family</option></select></label>
+        </div>
+        <div class="active-filters" id="active-filters" aria-live="polite"></div>
+        <div class="board-grid" id="board-grid"></div>
+        <div class="empty-state" id="empty-state" hidden><div class="empty-icon">/</div><h3 data-i18n="noMatch">No boards match those requirements.</h3><p data-i18n="noMatchHint">Try removing one filter or broadening your search.</p><button class="outline-button" id="empty-clear" type="button" data-i18n="resetFilters">Reset filters</button></div>
+      </div>
+    </section>
+  </main>
+
+  <section class="compare-tray" id="compare-tray" aria-live="polite" hidden>
+    <div class="compare-tray-inner"><div class="compare-label"><span class="compare-count" id="compare-count">0</span><span data-i18n="selectedCompare">selected for comparison</span></div><div class="compare-items" id="compare-items"></div><div class="compare-actions"><button class="text-button" id="clear-compare" type="button" data-i18n="clear">Clear</button><button class="primary-button" id="compare-button" type="button" disabled><span data-i18n="compareBoards">Compare boards</span> <span aria-hidden="true">→</span></button></div></div>
+  </section>
+
+  <div class="modal-backdrop" id="detail-modal" hidden>
+    <article class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title"><button class="modal-close" id="detail-close" type="button" aria-label="Close details">×</button><div id="detail-content"></div></article>
+  </div>
+  <div class="modal-backdrop" id="compare-modal" hidden>
+    <article class="compare-modal" role="dialog" aria-modal="true" aria-labelledby="compare-title"><button class="modal-close" id="compare-close" type="button" aria-label="Close comparison">×</button><div id="compare-content"></div></article>
+  </div>
+  <footer class="site-footer"><span>LILYGO MODEM SERIES</span><span data-i18n="dataSource">Specifications are sourced from this repository's documentation and schematics.</span><a href="../model_comparison.md"><span data-i18n="viewDocs">View documentation</span> ↗</a></footer>
+  <script src="./app.js"></script>
+</body>
+</html>

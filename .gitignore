@@ -3,6 +3,7 @@
 test
 script
 build
+/_site/
 extras
 images/product/jpeg/*
 
