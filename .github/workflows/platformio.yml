@@ -2,89 +2,90 @@ name: PlatformIO CI
 
 on:
   workflow_dispatch:
+    inputs:
+      audit_environment:
+        description: "Optional platformio.ini environment to compile against every example"
+        type: string
   pull_request:
-  push:
     paths:
       - "examples/**"
       - "lib/**"
-      - ".github/workflows/platformio.yml"
+      - "boards/**"
       - "platformio.ini"
+      - ".github/scripts/platformio_ci.py"
+      - ".github/workflows/platformio.yml"
+  push:
+    branches: [main]
+    paths:
+      - "examples/**"
+      - "lib/**"
+      - "boards/**"
+      - "platformio.ini"
+      - ".github/scripts/platformio_ci.py"
+      - ".github/workflows/platformio.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}-${{ inputs.audit_environment }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.11"
+  PLATFORMIO_VERSION: "6.2.0"
 
 jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Select boards and examples
+        id: plan
+        env:
+          PIO_AUDIT_ENVIRONMENT: ${{ inputs.audit_environment }}
+        run: python3 .github/scripts/platformio_ci.py plan
+
   build:
-    runs-on: ubuntu-latest
+    name: Build (${{ matrix.environment }})
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
     strategy:
-      matrix:
-        envs:
-          [
-            T-A7670X,
-            T-Call-A7670X-V1-0,
-            T-SIM7670G,
-            T-A7608X,
-            T-A7608X-S3,
-            T-SIM7600X
-            # T-Call-A7670X-V1-1,
-            # T-A7608X-DC-S3,
-          ]
-        examples:
-          - examples/ATdebug
-          - examples/Blynk_Console
-          - examples/DeepSleep
-          - examples/ExternalGPS_A7670G_Only
-          - examples/GPS_BuiltIn
-          - examples/GPS_NMEA_Parse
-          - examples/GPS_NMEA_Output
-          - examples/GPS_Acceleration
-          - examples/HttpClient
-          - examples/HttpsClient
-          - examples/LBSExample
-          - examples/ModemSleep
-          - examples/ModemPowerOff
-          - examples/MqttClient
-          - examples/Network
-          - examples/ReadBattery
-          - examples/SDCard
-          - examples/SendSMS
-          - examples/ReadSMS
-          - examples/SerialRS485
-          - examples/VoiceCalls
-          - examples/MqttsBuiltlnAuth
-          - examples/MqttsBuiltlnSSL
-          - examples/MqttsBuiltlnNoSSL
-          - examples/MqttsBuiltlnAWS
-          - examples/MqttsBuiltlnHivemq
-          - examples/HttpsBuiltlnGet
-          - examples/HttpsBuiltlnPost
-          - examples/MqttsBuiltlnEMQX
-          - examples/HttpsOTAUpgrade
-          - examples/HP303BSensor
-          - examples/SPIExample
-          - examples/SendLocationFromSMS
-          - examples/SendLocationFromSMS_Use_TinyGPS
-          - examples/PowerMonitoring
-          - examples/GPS_BuiltInEx
-          - examples/TextToSpeech
-          #- examples/ULP_Monitor
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
 
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/cache@v3
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Cache PlatformIO packages
+        uses: actions/cache@v6
         with:
           path: |
             ~/.cache/pip
             ~/.platformio/.cache
-          key: ${{ runner.os }}-pio
-      - uses: actions/setup-python@v4
-        with:
-          python-version: "3.9"
-      - name: Install PlatformIO Core
-        run: pip install --upgrade platformio
+            ~/.platformio/packages
+            ~/.platformio/platforms
+          key: ${{ runner.os }}-${{ runner.arch }}-platformio-${{ env.PYTHON_VERSION }}-${{ env.PLATFORMIO_VERSION }}-${{ matrix.board }}-${{ hashFiles('platformio.ini') }}
+          restore-keys: |
+            ${{ runner.os }}-${{ runner.arch }}-platformio-${{ env.PYTHON_VERSION }}-${{ env.PLATFORMIO_VERSION }}-${{ matrix.board }}-
 
-      - name: Run PlatformIO
-        run: |
-          if [ -f "${{ matrix.examples }}/.skip."${{ matrix.envs }} ];then
-            echo "Skip" ${{ matrix.examples }}
-          else
-            export PLATFORMIO_SRC_DIR=${{ matrix.examples }}
-            pio run -e  ${{ matrix.envs }}
-          fi
+      - name: Install PlatformIO Core
+        run: python -m pip install "platformio==$PLATFORMIO_VERSION"
+
+      - name: Compile examples
+        env:
+          PIO_ENVIRONMENT: ${{ matrix.environment }}
+          PIO_EXAMPLES: ${{ toJSON(matrix.examples) }}
+        run: python .github/scripts/platformio_ci.py build
