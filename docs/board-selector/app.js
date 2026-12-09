@@ -17,6 +17,7 @@
   { id:'q335', sku:'Q335', name:'T-A7670SA', modem:'A7670SA-FASE', platform:'ESP32-WROVER-B / N4R8', series:'Classic ESP32', image:'../images/product/png/Q335-T-A7670SA-ESP32.png', voice:true, gnss:true, catm:false, global:false, qwiic:false, esim:false, camera:false, pps:false, tags:['ESP32','South America'], note:'SA regional A7670X board with voice and GNSS.', doc:'../en/esp32/a7670-esp32/README.MD' },
   { id:'q380', sku:'Q380', name:'T-A7670G', modem:'A7670G-LLSE', platform:'ESP32-WROVER-B / N4R8', series:'Classic ESP32', image:'../images/product/png/Q380-T-A7670G-ESP32.png', voice:true, gnss:false, catm:false, global:true, qwiic:false, esim:false, camera:false, pps:false, tags:['ESP32','Global bands'], note:'Global A7670G version for projects that need voice and a classic ESP32 base.', doc:'../en/esp32/a7670-esp32/README.MD' },
   { id:'q425', sku:'Q425', name:'T-A7670G', modem:'A7670G-LLSE + L76K', platform:'ESP32-WROVER-B / N4R8', series:'Classic ESP32', image:'../images/product/png/Q425-T-A7670G-GPS-ESP32.png', voice:true, gnss:true, catm:false, global:true, qwiic:false, esim:false, camera:false, pps:false, tags:['ESP32','External GNSS'], note:'Global A7670G with an external L76K GNSS module included.', doc:'../en/esp32/a7670-esp32/README.MD' },
+  { id:'q436', sku:'Q436', name:'T-A7670E', modem:'A7670E-LNXY-UBL', platform:'ESP32-WROVER-B / N4R8', series:'Classic ESP32', image:'../images/product/png/Q425-T-A7670G-GPS-ESP32.png', voice:false, gnss:false, catm:false, global:false, qwiic:false, esim:false, camera:false, pps:false, tags:['ESP32','Only 4G'], note:'Classic ESP32 A7670E LTE-only version without GNSS, voice or SMS.', doc:'../en/esp32/a7670-esp32/README.MD' },
   { id:'q343', sku:'Q343', name:'T-A7608SA', modem:'A7608SA-H GPS', platform:'ESP32-WROVER-B / N4R8', series:'Classic ESP32', image:'../images/product/png/Q344-T-A7608-ESP32.png', voice:true, gnss:true, catm:false, global:false, qwiic:false, esim:false, camera:false, pps:false, tags:['ESP32','GPS'], note:'Classic ESP32 A7608SA-H with voice and GPS.', doc:'../en/esp32/a7608-esp32/README.MD' },
   { id:'q347', sku:'Q347', name:'T-A7608SA', modem:'A7608SA-H no GPS', platform:'ESP32-WROVER-B / N4R8', series:'Classic ESP32', image:'../images/product/png/Q344-T-A7608-ESP32.png', voice:true, gnss:false, catm:false, global:false, qwiic:false, esim:false, camera:false, pps:false, tags:['ESP32','Voice'], note:'Classic ESP32 A7608SA-H version without GPS.', doc:'../en/esp32/a7608-esp32/README.MD' }
   ,{ id:'q141', sku:'Q141', name:'T-SIM7000G', modem:'SIM7000G', platform:'ESP32-WROVER-B / N4R8', series:'Classic ESP32', image:'../images/product/png/Q141-SIM7000G-ESP32.png', voice:false, gnss:true, catm:true, global:true, qwiic:false, esim:false, camera:false, pps:false, tags:['Cat-M / NB-IoT','GSM fallback'], note:'Classic ESP32 Cat-M/NB-IoT board with GSM fallback for telemetry products.', doc:'../en/esp32/sim7000-esp32/README.MD' }
@@ -68,6 +69,7 @@ const boardDetails = {
   q335: { gpio:'11 available', sleep:'TBD', seamless:false, pitch:'Classic ESP32 A7670SA voice and GNSS board for South America.', caution:'No seamless USB/battery power switching; confirm regional bands.' },
   q380: { gpio:'11 available', sleep:'TBD', seamless:false, pitch:'Global A7670G voice board on the classic ESP32 platform.', caution:'No seamless USB/battery power switching; GNSS is not included.' },
   q425: { gpio:'9 available', sleep:'TBD', seamless:false, pitch:'Global A7670G voice board with external L76K GNSS.', caution:'No seamless USB/battery power switching; external GNSS uses additional GPIO.' },
+  q436: { gpio:'11 available', sleep:'TBD', seamless:false, pitch:'Classic ESP32 LTE-only A7670E board for data applications.', caution:'No seamless USB/battery power switching; this SKU has no GNSS, voice or SMS support.' },
   q343: { gpio:'12 available', sleep:'TBD', seamless:false, pitch:'Classic ESP32 A7608SA Cat 4 voice and GNSS board.', caution:'No seamless USB/battery power switching; use the production firmware procedure for A7608.' },
   q347: { gpio:'12 available', sleep:'TBD', seamless:false, pitch:'Classic ESP32 A7608SA Cat 4 voice board without GNSS.', caution:'No seamless USB/battery power switching; this SKU does not include GNSS.' }
   ,q141: { gpio:'13 available', sleep:'TBD', seamless:false, pitch:'Classic ESP32 Cat-M/NB-IoT telemetry board with GSM fallback.', caution:'No seamless USB/battery power switching; SMS is limited to GSM.' }
@@ -106,6 +108,7 @@ const networkProfiles = {
 const bandProfiles = {
   sim800l:'GSM:850/900/1800/1900MHz',
   a7670e:'LTE-FDD:B1/B3/B5/B7/B8/B20; GSM:900/1800MHz',
+  a7670eLte:'LTE-FDD:B1/B3/B5/B7/B8/B20',
   a7670sa:'LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B28/B66; GSM:850/900/1800/1900MHz',
   a7670g:'LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B20/B28/B66; LTE-TDD:B34/B38/B39/B40/B41; GSM:850/900/1800/1900MHz',
   a7608e:'LTE-FDD:B1/B3/B5/B7/B8/B20; LTE-TDD:B38/B40/B41; WCDMA:B1/B8; GSM:900/1800MHz',
@@ -127,6 +130,7 @@ function bandsForModem(modem) {
   if (/SIM800L/.test(modem)) return bandProfiles.sim800l;
   if (/A7670G/.test(modem)) return bandProfiles.a7670g;
   if (/A7670SA/.test(modem)) return bandProfiles.a7670sa;
+  if (/A7670E-LNXY-UBL/.test(modem)) return bandProfiles.a7670eLte;
   if (/A7670E/.test(modem)) return bandProfiles.a7670e;
   if (/A7608SA/.test(modem)) return bandProfiles.a7608sa;
   if (/A7608E/.test(modem)) return bandProfiles.a7608e;
@@ -153,14 +157,15 @@ boards.forEach(board => {
   if (board.id === 'q329') Object.assign(board, { inputVoltage:'USB-C: 5 V; DC input: 5-12 V', battery:'TBD', charging:'TBD' });
   if (board.id === 'h744') Object.assign(board, { inputVoltage:'USB-C: 5 V; PoE: 36-57 V', battery:'TBD', charging:'TBD' });
   if (board.series === 'PCIe modem') Object.assign(board, { gpio:'N/A', sleep:'TBD', seamless:'TBD', inputVoltage:'4.2 V', battery:'N/A', charging:'Depends on mainboard', pitch:board.note, caution:'Use a regulated 4.2 V supply and confirm host-board DIP settings before power-up.' });
-  board.sms = /SIM800L/.test(board.modem) ? 'yes'
+  board.sms = /A7670E-LNXY-UBL/.test(board.modem) ? 'no'
+    : /SIM800L/.test(board.modem) ? 'yes'
     : /SIM7670G/.test(board.modem) ? 'conditional'
     : /SIM7000G|SIM7000A/.test(board.modem) ? 'gsmOnly'
     : /SIM7020G|SIM7070G|SIM7080G/.test(board.modem) ? 'no'
     : /SIM7600|A7670|A7608/.test(board.modem) ? 'yes'
     : 'modemDependent';
   const bmsProfiles = {
-    h606:'pmu', h707:'dw01v', h694:'dw06d', h657:'dw06d', q334:'dw06d', q335:'dw06d', q380:'dw06d', q425:'dw06d',
+    h606:'pmu', h707:'dw01v', h694:'dw06d', h657:'dw06d', q334:'dw06d', q335:'dw06d', q380:'dw06d', q425:'dw06d', q436:'dw06d',
     q343:'dw06d', q347:'dw06d', q141:'dw01v', q323:'dw01v', q210:'dw01v', q342:'dw01v', q190:'dw01v', q387:'dw01v', q427:'dw01v', q197:'dw01v', h700:'none', 'h700-a':'none', q103:'ip5306', 'q103-01':'ip5306', q415:'pmic', q329:'tbd', h744:'tbd'
   };
   board.bms = board.series === 'Standard Series' ? 'integrated' : board.series === 'PCIe modem' ? 'mainboard' : bmsProfiles[board.id] || 'tbd';
@@ -174,6 +179,7 @@ boards.forEach(board => {
   let network = 'cat1gsm';
   if (/SIM800L/.test(board.modem)) network = 'gsm';
   if (/SIM7670G/.test(board.modem)) network = 'cat1';
+  if (/A7670E-LNXY-UBL/.test(board.modem)) network = 'cat1';
   if (/SIM7000|SIM7020|SIM7070|SIM7080/.test(board.modem)) network = 'catm';
   if (/SIM7600|A7608/.test(board.modem)) network = 'cat4';
   if (/Replaceable PCIe/.test(board.modem)) network = 'modular';
