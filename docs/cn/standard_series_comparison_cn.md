@@ -98,7 +98,7 @@ Standard系列是LilyGo推出的基于ESP32-S3的蜂窝物联网开发板，具�
 | 电话通话 | ✅*     | ❌        | ❌         | ❌        | ✅             |
 | SMS      | ✅*     | ✅**      | 仅GSM(2G) | ❌        | ✅             |
 | LTE-FDD  | ✅      | ✅        | ✅         | ✅        | ✅             |
-| LTE-TDD  | ❌      | ✅        | ❌         | ❌        | ✅             |
+| LTE-TDD  | ✅*     | ✅        | ❌         | ❌        | ✅             |
 | WCDMA    | ❌      | ❌        | ❌         | ❌        | ✅             |
 | GSM      | ✅      | ❌        | ✅         | ❌        | ✅             |
 | Cat-M    | ❌      | ❌        | ✅         | ✅        | ❌             |
@@ -124,10 +124,10 @@ Standard系列是LilyGo推出的基于ESP32-S3的蜂窝物联网开发板，具�
 根据具体模块版本支持不同频段：
 - A7670E-FASE: LTE-FDD B1/B3/B5/B7/B8/B20, GSM 900/1800
 - A7670SA-FASE: LTE-FDD B1/B2/B3/B4/B5/B7/B8/B28/B66, GSM 850/900/1800/1900
-- A7670G-LLSE: LTE-FDD B1/B2/B3/B4/B5/B7/B8/B20/B28/B66, LTE-TDD B34/B38/B39/B40/B41, GSM 850/900/1800/1900
+- A7670G-LLSE: LTE-FDD B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66, LTE-TDD B34/B38/B39/B40/B41, GSM 850/900/1800/1900
 
 #### T-SIM7670G-S3-Standard
-- LTE-FDD: B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66/B71
+- LTE-FDD: B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66
 - LTE-TDD: B34/B38/B39/B40/B41
 
 #### T-SIM7000G-S3-Standard

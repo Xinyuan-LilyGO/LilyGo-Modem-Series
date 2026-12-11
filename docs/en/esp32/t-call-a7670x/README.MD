@@ -35,6 +35,7 @@
 | ------------ | --- | ---------- | --- | ----------------------------------------------------------- |
 | A7670E-FASE  | ✅   | ✅          | ✅   | LTE-FDD:B1/B3/B5/B7/B8/B20  GSM:900/1800                    |
 | A7670SA-FASE | ✅   | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B28/B66  GSM:850/900/1800/1900 |
+| A7670G-LLSE  | ❌   | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66  LTE-TDD:B34/B38/B39/B40/B41 GSM:850/900/1800/1900 |
 
 > [!IMPORTANT]
 > How to check the specific model version of the modem? Sending AT+SIMCOMATI can return the firmware version and hardware version used.

@@ -32,8 +32,8 @@
 | Q195 | A7670E-LASE     | ❌          | ❌                 | ✅          | ✅   | LTE-FDD:B1/B3/B5/B7/B8/B20  GSM:900/1800                                                    | With out GPS version |
 | Q335 | A7670SA-FASE    | ✅          | ❌                 | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B28/B66  GSM:850/900/1800/1900                                 | GPS Version          |
 | Q196 | A7670SA-LASE    | ❌          | ❌                 | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B28/B66  GSM:850/900/1800/1900                                 | With out GPS version |
-| Q380 | A7670G-LLSE     | ❌          | ❌                 | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B20/B28/B66  LTE-TDD:B34/B38/B39/B40/B41 GSM:850/900/1800/1900 | With out GPS version |
-| Q425 | A7670G-LLSE     | ❌          | [Quectel L76K][2]   | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B20/B28/B66  LTE-TDD:B34/B38/B39/B40/B41 GSM:850/900/1800/1900 | With out GPS version |
+| Q380 | A7670G-LLSE     | ❌          | ❌                 | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66  LTE-TDD:B34/B38/B39/B40/B41 GSM:850/900/1800/1900 | With out GPS version |
+| Q425 | A7670G-LLSE     | ❌          | [Quectel L76K][2]   | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66  LTE-TDD:B34/B38/B39/B40/B41 GSM:850/900/1800/1900 | With out GPS version |
 | Q436 | A7670E-LNXY-UBL | ❌          | ❌                 | ❌          | ❌   | LTE-FDD:B1/B3/B5/B7/B8/B20                                                                  | Only 4G Version      |
 
 <!-- | A7670E-LNMV     | ❌   | ❌          | ❌   | LTE-FDD:B1/B3/B5/B7/B8/B20                                                                                         | -->
