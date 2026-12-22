@@ -12,11 +12,11 @@
 
 ## 概述
 
-* This page introduces the hardware parameters related to `LilyGo SIM7600X ESP32 版本`
+* 本页介绍 `LilyGo SIM7600X ESP32 版本`
 
 ### 产品
 
-| Product               | SOC            | Flash         | PSRAM         |
+| 产品               | SOC            | Flash         | PSRAM         |
 | --------------------- | -------------- | ------------- | ------------- |
 | [T-SIM7600X ESP32][1] | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) |
 
@@ -24,7 +24,7 @@
 
 ### 模块差异
 
-| 型号         | GPS | 电话 | SMS | Frequency band                                                                                                                                     |
+| 型号         | GPS | 电话 | SMS | 频段                                                                                                                                     |
 | ------------- | --- | ---------- | --- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | SIM7600G-H R2 | ✅   | ✅          | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66 LTE-TDD:B34/B38/B39/B40/B41 WCDMA:B1/B2/B4/B5/B6/B8/B19  GSM:850/900/1800/1900MHz |
 
@@ -45,10 +45,10 @@
 5. 重启 `Visual Studio Code` 后，选择左上角的 `文件` -> `打开文件夹` -> 选择 `LilyGo-Modem-Series` 目录
 6. 等待第三方依赖库安装完成
 7. 点击 `platformio.ini` 文件，在 `platformio` 栏中
-8. Cancel the `;` symbol in front of the line `default_envs = T-SIM7600X` and use `T-SIM7600X` as the default environment
+8. 删除以下行前的 `;` 符号 `default_envs = T-SIM7600X`，并使用 `T-SIM7600X` 作为默认环境
 9. 取消注释 `src_dir = xxxx` 中的一行，确保只有一行有效。例如，要启用 `src_dir = examples/ATdebug`，删除前面的 `;` 符号并保存文件。现在将编译 ATDebug 示例。
 10. 点击左下角的 (✔) 符号进行编译
-11. Connect the board to the computer USB-C
+11. 通过 USB-C 将开发板连接到电脑
 12. 点击 (→) 上传固件
 13. 点击（插头符号）监控串口输出
 14. 如果无法写入，或 USB 设备持续闪烁，请查看下方的 **常见问题**
@@ -60,7 +60,7 @@
    * [Mac OS](https://www.wch-ic.com/downloads/CH34XSER_MAC_ZIP.html)
 2. 安装 [Arduino IDE](https://www.arduino.cc/en/software)
 3. 安装 [Arduino ESP32](https://docs.espressif.com/projects/arduino-esp32/en/latest/)
-4. 将 `lib` 目录中的所有文件夹复制到 `Sketchbook location` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
+4. 将 `lib` 目录中的所有文件夹复制到 `草图簿位置` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
     * Windows: `C:\Users\%USERNAME%\Documents\Arduino\libraries`
     * MacOS: `$HOME/Documents/Arduino/libraries`
     * Linux: `$HOME/Arduino/libraries`
@@ -72,25 +72,25 @@
 
     | 名称                                 | 值                                |
     | ------------------------------------ | ------------------------------------ |
-    | Board                                | **ESP32 Dev Module**                 |
-    | Port                                 | 您的端口                            |
-    | CPU Frequency                        | 240MHZ(WiFi/BT)                      |
-    | Core Debug Level                     | None                                 |
-    | Erase All Flash Before Sketch Upload | Disable                              |
-    | Events Run On                        | Core1                                |
-    | Flash Frequency                      | 80MHZ                                |
-    | Flash Mode                           | QIO                                  |
-    | Flash Size                           | **4MB(32Mb)**                        |
-    | JTAG Adapter                         | Disabled                             |
-    | Arduino Runs On                      | Core1                                |
-    | Partition Scheme                     | **Huge APP (3MB No OTA/1MB SPIFFS)** |
-    | PSRAM                                | **Enable**                           |
-    | Upload Speed                         | 921600                               |
-    | Programmer                           | **Esptool**                          |
+    | 开发板                                | **ESP32 Dev Module**                 |
+    | 端口                                 | 您的端口                            |
+    | CPU 频率                        | 240MHZ(WiFi/BT)                      |
+    | 核心调试级别                     | 无                                 |
+    | 上传草图前擦除全部 Flash | 禁用                              |
+    | 事件运行于                        | Core1                                |
+    | Flash 频率                      | 80MHZ                                |
+    | Flash 模式                           | QIO                                  |
+    | Flash 大小                           | **4MB(32Mb)**                        |
+    | JTAG 适配器                         | 禁用d                             |
+    | Arduino 运行于                      | Core1                                |
+    | 分区方案                     | **Huge APP (3MB No OTA/1MB SPIFFS)** |
+    | PSRAM                                | **启用**                           |
+    | 上传速度                         | 921600                               |
+    | 编程器                           | **Esptool**                          |
 
-     * `Partition Scheme` 请根据实际应用选择。例如选择 **Huge APP (3MB No OTA/1MB SPIFFS)** , 更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
+     * `分区方案` 请根据实际应用选择。例如选择 **Huge APP (3MB No OTA/1MB SPIFFS)** , 更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
 
-7. In the open sketch, select the `utilities.h` file and uncomment the line `// #define LILYGO_T_SIM7600X`. Delete the `//` and save the file to use this board as the default configuration.
+7. 在打开的草图中选择 `utilities.h` 文件，取消以下行的注释 `// #define LILYGO_T_SIM7600X`. 删除 `//` 并保存文件，将此开发板设为默认配置。
 
    ![board_select](../../../static/board_select.jpg)
 
@@ -105,71 +105,71 @@
 
 ### DIP 拨码开关
 
-<img src="../../../en/esp32/sim7600-esp32/images/DIP-SWITCH.png" alt="ESP programming mode" width="480" style="border: 0;"/>
+<img src="../../../en/esp32/sim7600-esp32/images/DIP-SWITCH.png" alt="ESP 编程模式" width="480" style="border: 0;"/>
 
 ### DIP 拨码开关原理图
 
-<img src="../../../en/esp32/sim7600-esp32/images/DIP.png" alt="ESP programming mode" width="480" style="border: 0;"/>
+<img src="../../../en/esp32/sim7600-esp32/images/DIP.png" alt="ESP 编程模式" width="480" style="border: 0;"/>
 
-| 名称  | GPIO NUM | ON                         | OFF                 |
+| 名称  | GPIO 编号 | ON                         | OFF                 |
 | ----- | -------- | -------------------------- | ------------------- |
-| Pin 1 | 27       | Connect to ESP             | Disconnect from ESP |
-| Pin 2 | 26       | Connect to ESP             | Disconnect from ESP |
-| Pin 3 | NC       | No connect                 | No connect          |
-| Pin 4 | PWRKEY   | Power on controlled by ESP | Power on start      |
+| Pin 1 | 27       | 连接到 ESP             | 断开与 ESP 的连接 |
+| Pin 2 | 26       | 连接到 ESP             | 断开与 ESP 的连接 |
+| Pin 3 | NC       | 未连接                 | 未连接          |
+| Pin 4 | PWRKEY   | 由 ESP 控制上电 | 上电启动      |
 
-#### ESP programming mode
+#### ESP 编程模式
 
-<img src="../../../en/esp32/sim7600-esp32/images/TTL.png" alt="ESP programming mode" width="240" style="border: 0;"/>
+<img src="../../../en/esp32/sim7600-esp32/images/TTL.png" alt="ESP 编程模式" width="240" style="border: 0;"/>
 
-* Switch P1~P2 to ON, and connect the modem's RX/TX to the ESP.
-* Switch P4 to OFF to enable ESP control of the modem.
+* 将 P1~P2 切换到 ON，并将调制解调器的 RX/TX 连接到 ESP。
+* 将 P4 切换到 OFF，使 ESP 控制调制解调器。
 
-#### USB Modem mode
+#### USB 调制解调器模式
 
-<img src="../../../en/esp32/sim7600-esp32/images/USB.png" alt="USB Modem mode" width="240" style="border: 0;"/>
+<img src="../../../en/esp32/sim7600-esp32/images/USB.png" alt="USB 调制解调器模式" width="240" style="border: 0;"/>
 
-* Switch P1~P2 to OFF, disconnect the modem's RX/TX to the ESP.
-* Switch P4 to ON to enable automatic startup upon power-on, eliminating the need for ESP to control the modem's power-on.
+* 将 P1~P2 切换到 OFF，断开调制解调器 RX/TX 与 ESP 的连接。
+* 将 P4 切换到 ON，使调制解调器上电自动启动，无需 ESP 控制其上电。
 
-* USB Modem mode is used to connect the modem to a PC to update the firmware or use dial-up Internet access.
+* USB 调制解调器模式用于将调制解调器连接到电脑，以更新固件或使用拨号上网。
 
-### 📍 Pins Map
+### 📍 引脚图
 
-| 名称            | GPIO NUM     | 可用 |
+| 名称            | GPIO 编号     | 可用 |
 | --------------- | ------------ | ---- |
-| Modem TX        | 27           | ❌    |
-| Modem RX        | 26           | ❌    |
-| Modem PWRKEY    | 4            | ❌    |
-| Modem RING      | 33           | ❌    |
-| Modem DTR       | 32           | ❌    |
-| Modem Flight    | 25           | ❌    |
-| Modem Status    | 34           | ❌    |
-| Board LED       | 12           | ❌    |
+| 调制解调器 TX        | 27           | ❌    |
+| 调制解调器 RX        | 26           | ❌    |
+| 调制解调器 PWRKEY    | 4            | ❌    |
+| 调制解调器 RING      | 33           | ❌    |
+| 调制解调器 DTR       | 32           | ❌    |
+| 调制解调器飞行模式    | 25           | ❌    |
+| 调制解调器状态    | 34           | ❌    |
+| 开发板 LED       | 12           | ❌    |
 | SD SCK          | 14           | ❌    |
 | SD MISO         | 2            | ❌    |
 | SD MOSI         | 15           | ❌    |
 | SD CS           | 13           | ❌    |
 | 电池 ADC 引脚 | 35           | ❌    |
 | 太阳能 ADC 引脚   | 36           | ❌    |
-| GPS Enabled     | Modem AUXVDD | ❌    |
-| Default SDA     | 21           | ✅️    |
-| Default SCL     | 22           | ✅️    |
+| GPS 使能     | 调制解调器 AUXVDD | ❌    |
+| 默认 SDA     | 21           | ✅️    |
+| 默认 SCL     | 22           | ✅️    |
 
-* 连接网络时必须将 Modem Flight 引脚设置为高电平，否则将处于离线模式，无法连接蜂窝网络。
-* 外设电源控制引脚。使用 SD 或 modem 时，必须将此 GPIO 设置为高电平，否则这些功能无法使用。
+* 连接网络时必须将 调制解调器飞行模式 引脚设置为高电平，否则将处于离线模式，无法连接蜂窝网络。
+* 外设电源控制引脚。使用 SD 或 调制解调器时，必须将此 GPIO 设置为高电平，否则这些功能无法使用。
 * ESP32 型号 GPIO33 及以上只能设置为输入，不能设置为输出
 
 > [!IMPORTANT]
 > ESP32 版本由于 SD 卡使用 IO2 作为 CS，插入 SD 卡时无法在 Arduino IDE 中上传软件，因此上传新代码时必须取出 SD 卡
 >
-> GPIO4(PWRKEY),GPIO26(TX),GPIO27(RX), is exposed on the header pins. Do not connect any wires to the GPIO4 position on the header pins; keep it unconnected.
+> GPIO4(PWRKEY)、GPIO26(TX)、GPIO27(RX) 已引出到排针。请勿在排针 GPIO4 位置连接导线，保持未连接。
 >
-> GPIO25 (Modem FlyMode) is exposed on the header. Do not connect any wires to the GPIO25 position on the header; keep it disconnected.
+> GPIO25（调制解调器飞行模式）已引出到排针。请勿在排针 GPIO25 位置连接导线，保持断开。
 >
-> GPIO32 (Modem DTR) is exposed on the header. Do not connect any wires to the GPIO32 position on the header; keep it disconnected.
+> GPIO32（调制解调器 DTR）已引出到排针。请勿在排针 GPIO32 位置连接导线，保持断开。
 >
-> GPIO33 (Modem RI) is exposed on the header. Do not connect any wires to the GPIO33 position on the header; keep it disconnected.
+> GPIO33（调制解调器 RI）已引出到排针。请勿在排针 GPIO33 位置连接导线，保持断开。
 
 ### ⚡ 电气参数
 
@@ -222,8 +222,8 @@
 
 | 按钮              | 功能                                                                             |
 | ------------------- | ------------------------------------------------------------------------------------ |
-| RST(Close to modem) | 复位设备按钮                                                                 |
-| PWR(Close to modem) | When the battery is first connected, press PWR to activate the battery power supply. |
+| RST（靠近调制解调器） | 复位设备按钮                                                                 |
+| PWR（靠近调制解调器） | 首次连接电池时，按下 PWR 以启用电池供电。 |
 
 * 以上命名方式以开发板丝印为准
 
@@ -235,18 +235,18 @@
 | AUX  | LTE 分集天线接口 |
 | GPS  | GPS 有源天线接口 |
 
-* When using, you only need to connect the LTE antenna you wear to the MAIN IPEX first generation interface. The AUX antenna does not need to be connected.
+* 使用时，只需将 LTE 天线连接到 MAIN IPEX 第一代接口，无需连接 AUX 天线。
 * 以上命名方式以开发板丝印为准
 
 ### LED 说明
 
 | 功能            | 颜色                            |
 | ------------------- | -------------------------------- |
-| 模块状态        | RED   (Near the modem)           |
-| 模块网络状态 | RED   (Near the modem)           |
-| 充电 LED          | RED  (Near the battery switch)   |
-| 充电完成 LED     | Green  (Near the battery switch) |
-| 板载 LED        | BLUE  (Near the esp module)      |
+| 模块状态        | 红色   (靠近调制解调器)           |
+| 模块网络状态 | 红色   (靠近调制解调器)           |
+| 充电 LED          | 红色  (靠近电池开关)   |
+| 充电完成 LED     | Green  (靠近电池开关) |
+| 板载 LED        | 蓝色  (靠近 ESP 模块)      |
 
 * 模块状态灯和网络状态灯无法关闭
 
@@ -256,9 +256,9 @@
 * [LTE 天线](../../../../datasheet/LTE%20Antenna%20Specifications.pdf)
 * [T-SIM7600X 原理图](../../../../schematic/esp32/T-SIM7600X-V1.3.pdf)
 * [SIMCOM 官方 SIM7600X 全部数据手册](https://cn.simcom.com/product/SIM7600X.html)
-* [For SIM7600 series documentation，请访问 datasheet 目录。](../../../../datasheet/SIM7600X/)
+* [SIM7600 系列文档请访问数据手册目录。](../../../../datasheet/SIM7600X/)
 * [开发板尺寸](../../../../dimensions/esp32/T-SIM7600-ESP32.dxf)
-* [开发板3D](../../../../dimensions/esp32/T-SIM7600-Board-3D.stp)
+* [开发板3D](../../../../dimensions/esp32/T-SIM7600-开发板-3D.stp)
 * [外壳](../../../../dimensions/esp32/T-SIM7600-ESP32-Case.zip)
 
 ### 常见问题
@@ -277,10 +277,10 @@
 
 * **无法上传任何 sketch，请手动进入上传模式。**
    1. 通过 USB 线连接开发板
-   2. Use wires to connect GND and IO0 together
-   3. Press RST button
-   4. Release the RST button
-   5. Disconnect IO0 from GND
+   2. 使用导线将 GND 与 IO0 连接在一起
+   3. 按下 RST 按钮
+   4. 松开 RST 按钮
+   5. 断开 IO0 与 GND 的连接
    6. 上传 sketch
 
 * **板载开关的作用**
@@ -292,11 +292,11 @@
   2. 仅连接电池时，VBUS 没有电压输出
   3. 如果想连接外部电源而不连接 USB-C，VBUS 引脚是唯一的电压输入引脚。请注意，VBUS 引脚的最大输入为 5V，不要超过 5V
 
-* **How to distinguish whether it has voice function?**
-  1. If you need to make a voice call, you need to buy a SIM7600G with an audio decoder. You can check the red box in the figure below. If there is no chip here, there is no decoder version and the voice call function cannot be used.
-  2. The figure below shows a version without a decoder. If there is a chip here, you can solder the microphone to the MIC+ and MIC- pads and the speaker to the SPK pad.
+* **如何判断是否支持语音功能？**
+  1. 如需语音通话，请购买带音频解码器的 SIM7600G，可查看下图红框位置。若此处没有芯片，则为无解码器版本，无法使用语音通话功能。
+  2. 下图为无解码器版本。若此处有芯片，可将麦克风焊接到 MIC+、MIC- 焊盘，将扬声器焊接到 SPK 焊盘。
 
-    <img src="../../../en/esp32/sim7600-esp32/images/decoder.jpg" alt="ESP programming mode" width="480" style="border: 0;"/>
+    <img src="../../../en/esp32/sim7600-esp32/images/decoder.jpg" alt="ESP 编程模式" width="480" style="border: 0;"/>
 
   * 兼容驻极体麦克风和扬声器，但不兼容数字麦克风；仅兼容驻极体麦克风。
 
@@ -305,6 +305,6 @@
 
 
 * 可以使用其他 GPS 天线吗？
-  1. 外部 GPS 天线必须是 3.3V 供电的有源 GPS 天线。 For example, the [MK-76](https://www.rfmw.com/datasheets/sanav/mk-76.pdf) 支持 2.5-5.5V，兼容。大多数有源 GPS 天线支持 2.5-5.5V 供电。详情请参考 GPS 天线数据手册。
+  1. 外部 GPS 天线必须是 3.3V 供电的有源 GPS 天线。 例如，[MK-76](https://www.rfmw.com/datasheets/sanav/mk-76.pdf) 支持 2.5-5.5V，兼容。大多数有源 GPS 天线支持 2.5-5.5V 供电。详情请参考 GPS 天线数据手册。
 
 [2]: https://item.szlcsc.com/datasheet/DW01V/140050.html?spm=sc.it.pdf.fd&lcsc_vid=QgRWVldWE1dZAwECQFUMVgYHFFRdXlxWRlELVFQFTgMxVlNTT1hdUldfQ1JeXjsOAxUeFF5JWBYZEEoEHg8JSQcJGk4%3D

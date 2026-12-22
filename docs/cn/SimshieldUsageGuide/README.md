@@ -110,7 +110,7 @@
 
 > [!IMPORTANT]
 >
-> SIM7600 的 DTR (IO32)、STATUS (IO34) 和 ON BOARD LED (IO12) 已重新分配给 SimShield。请不要将这三个 GPIO 用于其他用途。
+> SIM7600 的 DTR (IO32)、STATUS (IO34) 和 板载 LED (IO12) 已重新分配给 SimShield。请不要将这三个 GPIO 用于其他用途。
 >
 >
 
@@ -256,7 +256,7 @@
 * 下图中的垂直跳线帽将电池电流路由到 INA3221 通道 2，通过读取 INA3221 传感器可以监控电池充放电电流。**此时不要在压接端子接口上连接任何东西。**
 * 如果未连接跳线帽，则监控压接端子接口电流
 
-![Monitor battery charging and discharging jumper](../../en/SimshieldUsageGuide/images/battery_current_detection_mode.png)
+![电池充放电监测跳线](../../en/SimshieldUsageGuide/images/battery_current_detection_mode.png)
 
 ## 5V 2.00mm 2Pin 供电接口
 

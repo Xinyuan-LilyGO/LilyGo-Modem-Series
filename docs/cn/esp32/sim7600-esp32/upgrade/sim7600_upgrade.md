@@ -29,13 +29,13 @@
 
 ###### SIM7600E-H
 
-* **Suitable for modems with the prefix PN: S2-107EQ-XXXXX**
+* **适用于 PN 前缀为 S2-107EQ-XXXXX**
 
 * 🆕[LE11B14SIM7600M22](https://drive.google.com/file/d/1kHsw8LXSm2FYmcSWsaYiS7G8vvF9q2No/view?usp=sharing)
 
 ###### SIM7600E-L1C
 
-* **Suitable for modems with the prefix PN: S2-10A9C-XXXXX**
+* **适用于 PN 前缀为 S2-10A9C-XXXXX**
 
 * 🆕[LE20CB03SIM7600M11](https://drive.google.com/file/d/1huASLR3t2F_hZx7m92I-onnwKCmGh8fU/view?usp=sharing)
 
@@ -45,7 +45,7 @@
 
    <img  height="320" width="240" src=../images/USB.png>
 
-2. 将 Type-C 连接到调制解调器接口，即下图中的 `USB interface`
+2. 将 Type-C 连接到调制解调器接口，即下图中的 `USB 接口`
 
    <img  height="290" width="640" src=../images/step9.png>
 
@@ -61,7 +61,7 @@
 
 ### 4. 获取当前固件版本
 
-1. 上传 [ATDebug Sketch](../../../../../examples/ATdebug/ATdebug.ino)，此步骤是为了确保调制解调器正常启动
+1. 上传 [ATDebug 草图](../../../../../examples/ATdebug/ATdebug.ino)，此步骤是为了确保调制解调器正常启动
 
 2. 在升级之前，请发送 `AT+SIMCOMATI` 检查硬件版本，写入错误版本的固件将导致调制解调器变砖
 

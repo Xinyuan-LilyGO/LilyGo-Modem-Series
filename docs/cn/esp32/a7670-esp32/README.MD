@@ -12,7 +12,7 @@
 
 ## 概述
 
-* 本页介绍 `LilyGo A7670X ESP32 Version` 相关的硬件参数
+* 本页介绍 `LilyGo A7670X ESP32 版本` 相关的硬件参数
 
 ### 产品
 
@@ -42,7 +42,7 @@
 > 如何检查模块的具体型号版本？发送 AT+SIMCOMATI 可以返回使用的固件版本和硬件版本。
 >
 > 请注意，GNSS IPEX 天线连接器是否在 PCB 上取决于实际的模块版本。A7670G 模块不具有内置 GPS 功能，无论您的订单中是否包含 GPS。如果您购买了带 GPS 的 A7670G，您将需要使用外部 GPS 模块。
-> A7670G+GPS 订单使用外部 GPS 模块，只能使用 [ExternalGPS_A7670G_Only Example](../../../../examples/ExternalGPS_A7670G_Only/ExternalGPS_A7670G_Only.ino)。其他 GPS 示例无法使用。
+> A7670G+GPS 订单使用外部 GPS 模块，只能使用 [ExternalGPS_A7670G_Only示例](../../../../examples/ExternalGPS_A7670G_Only/ExternalGPS_A7670G_Only.ino)。其他 GPS 示例无法使用。
 > 
 > 下图清楚地显示，如果侧面包含 GPS 模块，则为带有外部 GPS 模块的版本。
 
@@ -74,7 +74,7 @@
    * [Mac OS](https://www.wch-ic.com/downloads/CH34XSER_MAC_ZIP.html)
 2. 安装 [Arduino IDE](https://www.arduino.cc/en/software)
 3. 安装 [Arduino ESP32](https://docs.espressif.com/projects/arduino-esp32/en/latest/)
-4. 将 `lib` 目录中的所有文件夹复制到 `Sketchbook location` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
+4. 将 `lib` 目录中的所有文件夹复制到 `草图簿位置` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
     * Windows: `C:\Users\%USERNAME%\Documents\Arduino\libraries`
     * MacOS: `$HOME/Documents/Arduino/libraries`
     * Linux: `$HOME/Arduino/libraries`
@@ -86,23 +86,23 @@
 
     | 名称                                   | 值                                   |
     | -------------------------------------- | ------------------------------------ |
-    | Board                                | **ESP32 Dev Module**                 |
-    | Port                                 | 您的端口                               |
-    | CPU Frequency                        | 240MHZ(WiFi/BT)                      |
-    | Core Debug Level                     | None                                 |
-    | Erase All Flash Before Sketch Upload | Disable                              |
-    | Events Run On                        | Core1                                |
-    | Flash Frequency                      | 80MHZ                                |
-    | Flash Mode                           | QIO                                  |
-    | Flash Size                           | **4MB(32Mb)**                        |
-    | JTAG Adapter                         | Disabled                             |
-    | Arduino Runs On                      | Core1                                |
-    | Partition Scheme                     | **Huge APP (3MB No OTA/1MB SPIFFS)** |
-    | PSRAM                                | **Enable**                           |
-    | Upload Speed                         | 921600                               |
-    | Programmer                           | **Esptool**                          |
+    | 开发板                                | **ESP32 Dev Module**                 |
+    | 端口                                 | 您的端口                               |
+    | CPU 频率                        | 240MHZ(WiFi/BT)                      |
+    | 核心调试级别                     | 无                                 |
+    | 上传草图前擦除全部 Flash | 禁用                              |
+    | 事件运行于                        | Core1                                |
+    | Flash 频率                      | 80MHZ                                |
+    | Flash 模式                           | QIO                                  |
+    | Flash 大小                           | **4MB(32Mb)**                        |
+    | JTAG 适配器                         | 禁用d                             |
+    | Arduino 运行于                      | Core1                                |
+    | 分区方案                     | **Huge APP (3MB No OTA/1MB SPIFFS)** |
+    | PSRAM                                | **启用**                           |
+    | 上传速度                         | 921600                               |
+    | 编程器                           | **Esptool**                          |
 
-     * `Partition Scheme` 请根据实际应用选择。例如选择 **Huge APP (3MB No OTA/1MB SPIFFS)**，更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
+     * `分区方案` 请根据实际应用选择。例如选择 **Huge APP (3MB No OTA/1MB SPIFFS)**，更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
 
 7. 在打开的 sketch 中，选择 `utilities.h` 文件，取消注释 `// #define LILYGO_T_A7670X` 行。删除 `//` 并保存文件，即可将此开发板作为默认配置。
 
@@ -119,29 +119,29 @@
 
 ### 📍 引脚图
 
-| 名称                                 | GPIO NUM | 可用 |
+| 名称                                 | GPIO 编号 | 可用 |
 | ------------------------------------ | -------- | ---- |
 | 外设电源控制                           | 12       | ❌    |
-| Modem TX                             | 26       | ❌    |
-| Modem RX                             | 27       | ❌    |
-| Modem PWR                            | 4        | ❌    |
-| Modem RESET                          | 5        | ❌    |
-| Modem RING                           | 33       | ❌    |
-| Modem DTR                            | 25       | ❌    |
+| 调制解调器 TX                             | 26       | ❌    |
+| 调制解调器 RX                             | 27       | ❌    |
+| 调制解调器电源                            | 4        | ❌    |
+| 调制解调器 RESET                          | 5        | ❌    |
+| 调制解调器 RING                           | 33       | ❌    |
+| 调制解调器 DTR                            | 25       | ❌    |
 | SD SCK                               | 14       | ❌    |
 | SD MISO                              | 2        | ❌    |
 | SD MOSI                              | 15       | ❌    |
 | SD CS                                | 13       | ❌    |
 | 电池 ADC 引脚                          | 35       | ❌    |
 | 太阳能 ADC 引脚                        | 36       | ❌    |
-| Default SDA                          | 21       | ✅️    |
-| Default SCL                          | 22       | ✅️    |
+| 默认 SDA                          | 21       | ✅️    |
+| 默认 SCL                          | 22       | ✅️    |
 | GNSS Tx    (仅 A7670G-GPS 版本)        | 21       | ❌    |
 | GNSS Rx    (仅 A7670G-GPS 版本)        | 22       | ❌    |
 | GNSS PPS   (仅 A7670G-GPS 版本)        | 23       | ❌    |
 | GNSS WakeUp(仅 A7670G-GPS 版本)        | 19       | ❌    |
 
-* 外设电源控制引脚。使用 SD 或 modem 时，必须将此 GPIO 设置为高电平，否则这些功能无法使用。
+* 外设电源控制引脚。使用 SD 或 调制解调器时，必须将此 GPIO 设置为高电平，否则这些功能无法使用。
 * ESP32 型号 GPIO33 及以上只能设置为输入，不能设置为输出
 * A7670G-GPS 版本 21/22 已被占用，不能用作 SDA/SCL。建议使用其他 GPIO 作为替代。
 * **GNSS WakeUp**：低电平进入待机模式，高电平进入工作模式。
@@ -152,7 +152,7 @@
 >
 > GPIO4(PWRKEY)、GPIO26(TX)、GPIO27(RX) 暴露在排针上。请勿在排针的 GPIO4 位置连接任何导线；保持未连接状态。
 >
-> GPIO5 (Modem RST) 暴露在排针上。请勿在排针的 GPIO5 位置连接任何导线；保持未连接状态。
+> GPIO5 (调制解调器 RST) 暴露在排针上。请勿在排针的 GPIO5 位置连接任何导线；保持未连接状态。
 >
 
 ### ⚡ 电气参数
@@ -208,7 +208,7 @@
 | ------------------- | ----------------------------------- |
 | IO0(靠近 esp)   | 可自定义功能/下载模式 |
 | RST                 | 复位设备按钮                |
-| BOT(靠近 modem) | 模块升级模式                  |
+| BOT(靠近调制解调器) | 模块升级模式                  |
 
 * 开机前按住 IO0 按钮。开发板现在处于等待下载模式。
 * 开机前保持 BOT 按钮按下，将模块置于固件更新模式。
@@ -227,8 +227,8 @@
 
 | 功能            | 颜色                           |
 | ------------------- | ------------------------------- |
-| 模块状态        | 红色   (靠近 modem)          |
-| 模块网络状态 | 红色   (靠近 modem)          |
+| 模块状态        | 红色   (靠近调制解调器)          |
+| 模块网络状态 | 红色   (靠近调制解调器)          |
 | 充电 LED          | 蓝色  (靠近电池开关) |
 | 充电完成 LED     | 蓝色  (靠近电池开关) |
 
@@ -241,7 +241,7 @@
 * [T-A7670X 原理图](../../../../schematic/esp32/T-A7670X-V1.4.pdf)
 * [L76K GPS原理图](../../../../schematic/shield/Extern-GPS-Module.pdf)
 * [SIMCOM 官方 A7670X 全部数据手册](https://cn.simcom.com/product/A7670X.html)
-* [A7670X 系列文档，请访问 datasheet 目录。](../../../../datasheet/A7670X/)
+* [A7670X 系列文档，请访问数据手册目录。](../../../../datasheet/A7670X/)
 * [开发板尺寸](../../../../dimensions/esp32/T-A760X-ESP32.dxf)
 * [外壳](../../../../dimensions/esp32/T-A7670X-Shell+GPS.7z)
 * [L76K GPS 模块数据手册](../../../../datasheet/GPS/)

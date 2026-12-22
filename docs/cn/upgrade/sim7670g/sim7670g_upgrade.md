@@ -26,7 +26,7 @@
 > [!IMPORTANT]
 > 请不要使用旧版本的刷机工具，因为它们在某些电脑上无法选择端口。
 >
-> 如果使用旧版本FlashTools，千万不要勾选EraseAll,否则会造成射频丢失导致modem无法工作,LilyGo 不推荐使用旧版FlashTools
+> 如果使用旧版本FlashTools，千万不要勾选EraseAll,否则会造成射频丢失导致调制解调器无法工作,LilyGo 不推荐使用旧版FlashTools
 
 
 ### `2`驱动
@@ -35,10 +35,10 @@
 
 ### `3`固件（兼容 LilyGo SIM7670G 和所有不同 PN 编号的调制解调器）
 
-<!-- * ~~[SIM7670G B02](https://drive.google.com/file/d/1-63xiw4TbGwHi3rQDzJpPKwp2SDNPXC1/view?usp=sharing) Known HTTP 715 Errors Don't use this version~~  -->
-- [🟡2374B03SIM767XM5A](https://drive.google.com/file/d/1bBrze2eDtrjEuJ_2yiufSo87eIk_mYkE/view?usp=sharing) <!-- 20241008 Update Fixed  HTTP 715 error-->
+<!-- * ~~[SIM7670G B02](https://drive.google.com/file/d/1-63xiw4TbGwHi3rQDzJpPKwp2SDNPXC1/view?usp=sharing) 已知存在 HTTP 715 错误，请勿使用此版本~~  -->
+- [🟡2374B03SIM767XM5A](https://drive.google.com/file/d/1bBrze2eDtrjEuJ_2yiufSo87eIk_mYkE/view?usp=sharing) <!-- 20241008 更新修复 HTTP 715 错误-->
 - [🟡2374B04SIM767XM5A](https://drive.google.com/file/d/1-akwKQJttLbtLD48ApagusfBvS9ixZ4F/view?usp=sharing)
-- [🟢稳定版:2374B05V01SIM767XM5A](https://drive.google.com/file/d/10VvMNzgKhAX25lHSIGHnD3ip7kWjFl0g/view?usp=sharing) <!-- 20241206 Fixed MQTTS error https://github.com/Xinyuan-LilyGO/LilyGO-T-A76XX/issues/183 , HTTPS MQTTS FIXED -->
+- [🟢稳定版:2374B05V01SIM767XM5A](https://drive.google.com/file/d/10VvMNzgKhAX25lHSIGHnD3ip7kWjFl0g/view?usp=sharing) <!-- 20241206 已修复 MQTTS 错误 https://github.com/Xinyuan-LilyGO/LilyGO-T-A76XX/issues/183 , HTTPS MQTTS 已修复 -->
 - [🔴2388B03SIM767XM5A 不推荐使用；存在很多问题。](https://drive.google.com/file/d/1_Gwj3v_6NCtC-6xQ8dGSrjayTFRJyVgu/view?usp=sharing)
 - [🟡:2388B04SIM767XM5A_M_SIM7670G-MNGV_V202250121](https://drive.google.com/file/d/1VCdWaWFyk2PfM0WGyceXML_7lgFYbyWe/view?usp=sharing)
 - [🟣最新:2397B01SIM767XM5A_M_SIM7670G-MNGV_V202260204](https://drive.google.com/file/d/149J1sh5L-iGmuGjyTjAG6a75QdGARiro/view?usp=sharing)

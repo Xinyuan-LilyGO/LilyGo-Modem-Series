@@ -12,13 +12,13 @@
 
 ## 概述
 
-* This page introduces the hardware parameters related to `LilyGo T-ETH-Elite ESP32S3 版本`
+* 本页介绍 `LilyGo T-ETH-Elite ESP32S3 版本`
 
 ### 产品
 
-| Product                     | SOC              | Flash          | PSRAM    |
+| 产品                     | SOC              | Flash          | PSRAM    |
 | --------------------------- | ---------------- | -------------- | -------- |
-| [T-ETH-Elite Main board][1] | ESP32-S3-WROOM-1 | 16MB(Quad-SPI) | 8MB(OPI) |
+| [T-ETH-Elite 主板][1] | ESP32-S3-WROOM-1 | 16MB(Quad-SPI) | 8MB(OPI) |
 
 [1]: https://lilygo.cc/products/a-t-pcie?variant=43043718725813
 
@@ -30,10 +30,10 @@
 4. 重启 `Visual Studio Code` 后，选择左上角的 `文件` -> `打开文件夹` -> 选择 `LilyGo-Modem-Series` 目录
 5. 等待第三方依赖库安装完成
 6. 点击 `platformio.ini` 文件，在 `platformio` 栏中
-7. Cancel the `;` symbol in front of the line `default_envs = T-ETH-ELITE-XXXX` and use `T-ETH-ELITE-XXXX` as the default environment, Name **XXXX** Please select according to the actual version
+7. 删除以下行前的 `;` 符号 `default_envs = T-ETH-ELITE-XXXX`，并使用 `T-ETH-ELITE-XXXX` 作为默认环境, **XXXX** 名称请根据实际版本选择
 8. 取消注释 `src_dir = xxxx` 中的一行，确保只有一行有效。例如，要启用 `src_dir = examples/ATdebug`，删除前面的 `;` 符号并保存文件。现在将编译 ATDebug 示例。
 9. 点击左下角的 (✔) 符号进行编译
-10. Connect the board to the computer USB-C
+10. 通过 USB-C 将开发板连接到电脑
 11. 点击 (→) 上传固件
 12. 点击（插头符号）监控串口输出
 13. 如果无法写入，或 USB 设备持续闪烁，请查看下方的 **常见问题**
@@ -42,7 +42,7 @@
 
 1. 安装 [Arduino IDE](https://www.arduino.cc/en/software)
 2. 安装 [Arduino ESP32](https://docs.espressif.com/projects/arduino-esp32/en/latest/)
-3. 将 `lib` 目录中的所有文件夹复制到 `Sketchbook location` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
+3. 将 `lib` 目录中的所有文件夹复制到 `草图簿位置` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
     * Windows: `C:\Users\%USERNAME%\Documents\Arduino\libraries`
     * MacOS: `$HOME/Documents/Arduino/libraries`
     * Linux: `$HOME/Arduino/libraries`
@@ -54,25 +54,25 @@
 
     | 名称                                 | 值                               |
     | ------------------------------------ | ----------------------------------- |
-    | Board                                | **ESP32S3 Dev Module**              |
-    | Port                                 | 您的端口                           |
-    | USB CDC On Boot                      | Enable                              |
-    | CPU Frequency                        | 240MHZ(WiFi)                        |
-    | Core Debug Level                     | None                                |
-    | USB DFU On Boot                      | Disable                             |
-    | Erase All Flash Before Sketch Upload | Disable                             |
-    | Flash Mode                           | QIO 80Mhz                           |
-    | Flash Size                           | **16MB(128Mb)**                     |
-    | Arduino Runs On                      | Core1                               |
-    | USB Firmware MSC On Boot             | Disable                             |
-    | Partition Scheme                     | **16M Flash (3MB APP/9.9MB FATFS)** |
+    | 开发板                                | **ESP32S3 Dev Module**              |
+    | 端口                                 | 您的端口                           |
+    | 启动时启用 USB CDC                      | 启用                              |
+    | CPU 频率                        | 240MHZ(WiFi)                        |
+    | 核心调试级别                     | 无                                |
+    | 启动时启用 USB DFU                      | 禁用                             |
+    | 上传草图前擦除全部 Flash | 禁用                             |
+    | Flash 模式                           | QIO 80Mhz                           |
+    | Flash 大小                           | **16MB(128Mb)**                     |
+    | Arduino 运行于                      | Core1                               |
+    | 启动时启用 USB 固件 MSC             | 禁用                             |
+    | 分区方案                     | **16M Flash (3MB APP/9.9MB FATFS)** |
     | PSRAM                                | **OPI PSRAM**                       |
-    | Upload Speed                         | 921600                              |
-    | Programmer                           | **Esptool**                         |
+    | 上传速度                         | 921600                              |
+    | 编程器                           | **Esptool**                         |
 
-     * `Partition Scheme` 请根据实际应用选择。例如选择 **Huge APP (3MB No OTA/1MB SPIFFS)** , 更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
+     * `分区方案` 请根据实际应用选择。例如选择 **Huge APP (3MB No OTA/1MB SPIFFS)** , 更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
 
-6. In the open sketch, select the `utilities.h` file and uncomment the line `// #define LILYGO_T_ETH_ELITE_XXXX`. Delete the `//` and save the file to use this board as the default configuration. Name **XXXX** Please select according to the actual version
+6. 在打开的草图中选择 `utilities.h` 文件，取消以下行的注释 `// #define LILYGO_T_ETH_ELITE_XXXX`. 删除 `//` 并保存文件，将此开发板设为默认配置。 **XXXX** 名称请根据实际版本选择
 
    ![board_select](../../../static/board_select.jpg)
 
@@ -84,43 +84,43 @@
 > 2. 打开 Arduino IDE 时，会提示有新的库可以更新。请点击不更新。更新后无法保证能够编译、运行等。请确保开发板正常运行后再决定是否更新。要知道由于库的差异，更新后可能会出现问题，或者默认配置（如 TinyGSM）将被覆盖。
 > 3. 如果更新后运行异常，请按照 Arduino 快速入门第 4 条删除 libraries 中的目录，并将 lib 中的文件夹重新拖入 libraries 目录。
 
-### 📍 Pins Map
+### 📍 引脚图
 
-| 名称         | GPIO NUM | 可用 |
+| 名称         | GPIO 编号 | 可用 |
 | ------------ | -------- | ---- |
-| Modem TX     | 6        | ❌    |
-| Modem RX     | 4        | ❌    |
-| Modem RING   | 1        | ❌    |
-| Modem DTR    | 5        | ❌    |
-| Modem PWRKEY | 3        | ❌    |
+| 调制解调器 TX     | 6        | ❌    |
+| 调制解调器 RX     | 4        | ❌    |
+| 调制解调器 RING   | 1        | ❌    |
+| 调制解调器 DTR    | 5        | ❌    |
+| 调制解调器 PWRKEY | 3        | ❌    |
 | GPS RX*      | 39       | ❌    |
 | GPS TX*      | 42       | ❌    |
 | SD SCK       | 10       | ❌    |
 | SD MISO      | 9        | ❌    |
 | SD MOSI      | 11       | ❌    |
 | SD CS        | 12       | ❌    |
-| Default SDA  | 17       | ✅️    |
-| Default SCL  | 18       | ✅️    |
+| 默认 SDA  | 17       | ✅️    |
+| 默认 SCL  | 18       | ✅️    |
 | ETH MISO     | 47       | ❌    |
 | ETH MOSI     | 21       | ❌    |
 | ETH SCK      | 48       | ❌    |
 | ETH CS       | 45       | ❌    |
 | ETH IRQ      | 14       | ❌    |
 | ETH RESET    | NC       | ❌    |
-| Board LED    | 38       | ❌    |
+| 开发板 LED    | 38       | ❌    |
 
 > [!TIP]
 >
-> [ESP32-S3 Consolidated Pin Overview](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf)
+> [ESP32-S3 引脚总览](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf)
 >
-> Input/Output: Any GPIO not listed can be used as input/output.
+> 输入/输出：未列出的 GPIO 均可用作输入或输出。
 >
-> ADC Pins: Only pins 1-21 are allowed as ADC inputs.
+> ADC 引脚：仅允许引脚 1 至 21 作为 ADC 输入。
 >
-> IO0/IO3/IO45/IO46 are Strapping Pins; their use is limited. Please see the **Strapping Pins** section of the [online documentation](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) for details.
+> IO0/IO3/IO45/IO46 是启动配置引脚，使用受限。详情请参阅[在线文档](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf)中的 **启动配置引脚** 部分。
 >
 
-### ⚡ Electrical parameters
+### ⚡ 电气参数
 
 | 特性             | 详情                     |
 | -------------------- | --------------------------- |
@@ -134,7 +134,7 @@
 | BOOT   | 可自定义功能/下载模式 |
 | RESET  | 复位设备按钮                |
 
-* Press and hold the BOT button before powering on. The board is now in waiting mode for downloading.
+* 上电前按住 BOT 按钮，开发板将进入等待下载模式。
 * 以上命名方式以开发板丝印为准
 
 ### 天线说明
@@ -150,8 +150,8 @@
 
 | 功能            | 颜色                |
 | ------------------- | -------------------- |
-| 模块状态        | RED   (On the modem) |
-| 模块网络状态 | RED   (On the modem) |
+| 模块状态        | 红色   (位于调制解调器上) |
+| 模块网络状态 | 红色   (位于调制解调器上) |
 
 * 模块状态灯和网络状态灯无法关闭
 
@@ -160,31 +160,31 @@
 * [GPS 天线](../../../../datasheet/GPS%20Antenna%20Specifications.pdf)
 * [LTE 天线](../../../../datasheet/LTE%20Antenna%20Specifications.pdf)
 
-#### SIM7000X Series
+#### SIM7000X 系列
 
 * [T-SIM7000G 原理图](../../../../schematic/esp32/T-SIM7000G-200415.pdf)
 * [SIMCOM 官方 SIM7000G 全部数据手册](https://cn.simcom.com/product/SIM7000X.html)
-* [For SIM7000 series documentation，请访问 datasheet 目录。](../../../../datasheet/SIM7000/)
+* [SIM7000 系列文档请访问数据手册目录。](../../../../datasheet/SIM7000/)
 
-#### A7608X Series
+#### A7608X 系列
 
 * [SIMCOM 官方 A7608X 全部数据手册](https://cn.simcom.com/product/A7608X-H-E_SA.html)
-* [For A7608 series documentation，请访问 datasheet 目录。](../../../../datasheet/A76XX/)
+* [A7608 系列文档请访问数据手册目录。](../../../../datasheet/A76XX/)
 
-#### SIM7670G Series
+#### SIM7670G 系列
 
 * [SIMCOM 官方 A7670X 全部数据手册](https://cn.simcom.com/product/A7670X.html)
-* [For A7670X series documentation，请访问 datasheet 目录。](../../../../datasheet/A76XX/)
+* [A7670X 系列文档请访问数据手册目录。](../../../../datasheet/A76XX/)
 
-#### SIM7600X Series
+#### SIM7600X 系列
 
 * [SIMCOM 官方 SIM7600X 全部数据手册](https://cn.simcom.com/product/SIM7600X.html)
-* [For SIM7600 series documentation，请访问 datasheet 目录。](../../../../datasheet/SIM7600X/)
+* [SIM7600 系列文档请访问数据手册目录。](../../../../datasheet/SIM7600X/)
 
-#### SIM7080G Series
+#### SIM7080G 系列
 
 * [SIMCOM 官方 SIM7080G-S3 全部数据手册](https://cn.simcom.com/product/SIM7080G.html)
-* [For SIM7080G-S3 series documentation，请访问 datasheet 目录。](../../../../datasheet/SIM7080/)
+* [SIM7080G-S3 系列文档请访问数据手册目录。](../../../../datasheet/SIM7080/)
 
 ### 常见问题
 
@@ -206,10 +206,10 @@
 
 * **无法上传任何 sketch，请手动进入上传模式。**
    1. 通过 USB 线连接开发板
-   2. Use wires to connect GND and BOOT together
-   3. Press RST button
-   4. Release the RESET button
-   5. Disconnect BOOT from GND
+   2. 使用导线将 GND 与 BOOT 连接在一起
+   3. 按下 RST 按钮
+   4. 松开 RESET 按钮
+   5. 断开 BOOT 与 GND 的连接
    6. 上传 sketch
 
 * **板载开关的作用**
@@ -221,7 +221,7 @@
   2. 仅连接电池时，VBUS 没有电压输出
   3. 如果想连接外部电源而不连接 USB-C，VBUS 引脚是唯一的电压输入引脚。请注意，VBUS 引脚的最大输入为 5V，不要超过 5V
 
-* *Unable to put the modem into sleep mode**
+* *调制解调器无法进入睡眠模式**
   1. PCIE 系列必须移除 VBUS 电感/电阻才能让模块进入睡眠模式
 
   <img  height="480" width="480" src=../../esp32/pcie-series-esp32/images/pcie.png>

@@ -39,7 +39,7 @@
 
 ### A7670G-LLSE 无 GPS
 
-<!-- * [A7670G B18](https://drive.google.com/file/d/10BxF-O2aPQ9vB5N97VT3bxPguURNoMvF/view?usp=sharing) Known HTTP 715 Errors Don't use this version- -->
+<!-- * [A7670G B18](https://drive.google.com/file/d/10BxF-O2aPQ9vB5N97VT3bxPguURNoMvF/view?usp=sharing) 已知存在 HTTP 715 错误，请勿使用此版本- -->
 * [A7670G-LLSE A124B01](https://drive.google.com/file/d/1-UOq_7TxU8aNAY4KKuXtnoRt0UZwipSQ/view?usp=sharing)
 
 <!-- (LTE-FDD B1/B2/B3/B4/B5/B7/B8/B12*/B13*LB18*/B19*/B20/B25*/B26*/B28/B66/ LTE-TDD B34/B38/B39/B40/B41 GSM/GPRS/EDGE 850/900/1800/1900 MHz) -->
@@ -55,8 +55,8 @@
 
 ### A7670E-LASE 无 GPS
 
-<!-- * [A7670E-LASE B14](https://drive.google.com/file/d/1ERblToPH4FoAo2dVYn3B--u_FzhIzeMQ/view?usp=sharing) Known HTTP 715 Errors Don't use this version-->
-* [A7670E-LASE A124B01](https://drive.google.com/file/d/1-14KABQxVgjcJjJVuofp1BkZd0VYZVWA/view?usp=sharing)<!-- 20241008 Update Fixed  HTTP 715 error-->
+<!-- * [A7670E-LASE B14](https://drive.google.com/file/d/1ERblToPH4FoAo2dVYn3B--u_FzhIzeMQ/view?usp=sharing) 已知存在 HTTP 715 错误，请勿使用此版本-->
+* [A7670E-LASE A124B01](https://drive.google.com/file/d/1-14KABQxVgjcJjJVuofp1BkZd0VYZVWA/view?usp=sharing)<!-- 20241008 更新修复 HTTP 715 错误-->
 * 🆕[A7670E-LASE A124B02](https://drive.google.com/file/d/1PJ6xogfZqH1fFin-V_Mio9rExiVIL-lz/view?usp=sharing)
 
 ------------------------
@@ -64,14 +64,14 @@
 ### A7670E-FASE 有 GPS
 
 <!-- A011B07V01A7670M7_F_A7670E-FASE_CD_V101230711 -->
-* [A7670E-FASE B07](https://drive.google.com/file/d/1-5A9w4MCXNz6F5ODhynne0rC9IUOeOdH/view?usp=sharing)<!-- 20241008 Update Fixed  HTTP 715 error-->
+* [A7670E-FASE B07](https://drive.google.com/file/d/1-5A9w4MCXNz6F5ODhynne0rC9IUOeOdH/view?usp=sharing)<!-- 20241008 更新修复 HTTP 715 错误-->
 
 ------------------------
 
 ### A7670SA-FASE 有 GPS
 
 <!-- A011B07V01A7670M7_F_A7670SA-FASE_CD_V101230712 -->
-* [A7670SA-FASE-A011B07V01A7670M7](https://drive.google.com/file/d/1-CcYlyPOYpIpcmSDjnfIXDE-GuazzLjO/view?usp=sharing) <!-- 20241009 Update Fixed  HTTP 715 error-->
+* [A7670SA-FASE-A011B07V01A7670M7](https://drive.google.com/file/d/1-CcYlyPOYpIpcmSDjnfIXDE-GuazzLjO/view?usp=sharing) <!-- 20241009 更新修复 HTTP 715 错误-->
 <!-- A011B09A7670M7_F_A7670SA-FASE_CD_V101230712.rar -->
 * 🆕[A7670SA-FASE-A011B09A7670M7](https://drive.google.com/file/d/1nyIHD29vpMsm7do0SJIF8WNhXoop1K2V/view?usp=sharing)
 

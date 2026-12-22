@@ -12,13 +12,13 @@
 
 ## 概述
 
-* This page introduces the hardware parameters related to `LilyGo T-Internet-COM ESP32 版本`
+* 本页介绍 `LilyGo T-Internet-COM ESP32 版本`
 
 ### 产品
 
-| Product                        | SOC            | Flash         | PSRAM         |
+| 产品                        | SOC            | Flash         | PSRAM         |
 | ------------------------------ | -------------- | ------------- | ------------- |
-| [T-Internet-COM Main board][1] | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) |
+| [T-Internet-COM 主板][1] | ESP32-WROVER-E | 4MB(Quad-SPI) | 8MB(Quad-SPI) |
 
 [1]: https://lilygo.cc/products/t-internet-com
 
@@ -33,10 +33,10 @@
 5. 重启 `Visual Studio Code` 后，选择左上角的 `文件` -> `打开文件夹` -> 选择 `LilyGo-Modem-Series` 目录
 6. 等待第三方依赖库安装完成
 7. 点击 `platformio.ini` 文件，在 `platformio` 栏中
-8. Cancel the `;` symbol in front of the line `default_envs = T-InternetCOM-XXXX` and use `T-InternetCOM-XXXX` as the default environment, Name **XXXX** Please select according to the actual version
+8. 删除以下行前的 `;` 符号 `default_envs = T-InternetCOM-XXXX`，并使用 `T-InternetCOM-XXXX` 作为默认环境, **XXXX** 名称请根据实际版本选择
 9. 取消注释 `src_dir = xxxx` 中的一行，确保只有一行有效。例如，要启用 `src_dir = examples/ATdebug`，删除前面的 `;` 符号并保存文件。现在将编译 ATDebug 示例。
 10. 点击左下角的 (✔) 符号进行编译
-11. Connect the board to the computer USB-C
+11. 通过 USB-C 将开发板连接到电脑
 12. 点击 (→) 上传固件
 13. 点击（插头符号）监控串口输出
 14. 如果无法写入，或 USB 设备持续闪烁，请查看下方的 **常见问题**
@@ -48,7 +48,7 @@
    * [Mac OS](https://www.wch-ic.com/downloads/CH34XSER_MAC_ZIP.html)
 2. 安装 [Arduino IDE](https://www.arduino.cc/en/software)
 3. 安装 [Arduino ESP32](https://docs.espressif.com/projects/arduino-esp32/en/latest/)
-4. 将 `lib` 目录中的所有文件夹复制到 `Sketchbook location` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
+4. 将 `lib` 目录中的所有文件夹复制到 `草图簿位置` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
     * Windows: `C:\Users\%USERNAME%\Documents\Arduino\libraries`
     * MacOS: `$HOME/Documents/Arduino/libraries`
     * Linux: `$HOME/Arduino/libraries`
@@ -60,25 +60,25 @@
 
     | 名称                                 | 值                                   |
     | ------------------------------------ | ------------------------------------ |
-    | Board                                | **ESP32 Dev Module**                 |
-    | Port                                 | 您的端口                             |
-    | CPU Frequency                        | 240MHZ(WiFi/BT)                      |
-    | Core Debug Level                     | None                                 |
-    | Erase All Flash Before Sketch Upload | Disable                              |
-    | Events Run On                        | Core1                                |
-    | Flash Frequency                      | 80MHZ                                |
-    | Flash Mode                           | QIO                                  |
-    | Flash Size                           | **4MB(32Mb)**                        |
-    | JTAG Adapter                         | Disabled                             |
-    | Arduino Runs On                      | Core1                                |
-    | Partition Scheme                     | **Huge APP (3MB No OTA/1MB SPIFFS)** |
-    | PSRAM                                | **Enable**                           |
-    | Upload Speed                         | 921600                               |
-    | Programmer                           | **Esptool**                          |
+    | 开发板                                | **ESP32 Dev Module**                 |
+    | 端口                                 | 您的端口                             |
+    | CPU 频率                        | 240MHZ(WiFi/BT)                      |
+    | 核心调试级别                     | 无                                 |
+    | 上传草图前擦除全部 Flash | 禁用                              |
+    | 事件运行于                        | Core1                                |
+    | Flash 频率                      | 80MHZ                                |
+    | Flash 模式                           | QIO                                  |
+    | Flash 大小                           | **4MB(32Mb)**                        |
+    | JTAG 适配器                         | 禁用d                             |
+    | Arduino 运行于                      | Core1                                |
+    | 分区方案                     | **Huge APP (3MB No OTA/1MB SPIFFS)** |
+    | PSRAM                                | **启用**                           |
+    | 上传速度                         | 921600                               |
+    | 编程器                           | **Esptool**                          |
 
-     * `Partition Scheme` 请根据实际应用选择。例如选择 **Huge APP (3MB No OTA/1MB SPIFFS)** , 更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
+     * `分区方案` 请根据实际应用选择。例如选择 **Huge APP (3MB No OTA/1MB SPIFFS)** , 更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
 
-7. In the open sketch, select the `utilities.h` file and uncomment the line `// #define LILYGO_T_INTERNET_COM__XXXX`. Delete the `//` and save the file to use this board as the default configuration. Name **XXXX** Please select according to the actual version
+7. 在打开的草图中选择 `utilities.h` 文件，取消以下行的注释 `// #define LILYGO_T_INTERNET_COM__XXXX`. 删除 `//` 并保存文件，将此开发板设为默认配置。 **XXXX** 名称请根据实际版本选择
 
    ![board_select](../../../static/board_select.jpg)
 
@@ -90,24 +90,24 @@
 > 2. 打开 Arduino IDE 时，会提示有新的库可以更新。请点击不更新。更新后无法保证能够编译、运行等。请确保开发板正常运行后再决定是否更新。要知道由于库的差异，更新后可能会出现问题，或者默认配置（如 TinyGSM）将被覆盖。
 > 3. 如果更新后运行异常，请按照 Arduino 快速入门第 4 条删除 libraries 中的目录，并将 lib 中的文件夹重新拖入 libraries 目录。
 
-### 📍 Pins Map
+### 📍 引脚图
 
-| 名称         | GPIO NUM | 可用 |
+| 名称         | GPIO 编号 | 可用 |
 | ------------ | -------- | ---- |
-| Modem TX     | 33       | ❌    |
-| Modem RX     | 35       | ❌    |
-| Modem PWRKEY | 32       | ❌    |
+| 调制解调器 TX     | 33       | ❌    |
+| 调制解调器 RX     | 35       | ❌    |
+| 调制解调器 PWRKEY | 32       | ❌    |
 | RGB LED      | 12       | ❌    |
 | SD SCK       | 14       | ❌    |
 | SD MISO      | 2        | ❌    |
 | SD MOSI      | 15       | ❌    |
 | SD CS        | 13       | ❌    |
-| Modem DTR    | ❌        | ❌    |
-| Modem RING   | ❌        | ❌    |
+| 调制解调器 DTR    | ❌        | ❌    |
+| 调制解调器 RING   | ❌        | ❌    |
 
 * ESP32 型号 GPIO33 及以上只能设置为输入，不能设置为输出
 
-### ⚡ Electrical parameters
+### ⚡ 电气参数
 
 | 特性            | 详情  |
 | --------------- | ----- |
@@ -121,7 +121,7 @@
 | BOT  | 可自定义功能/下载模式 |
 | RSET | 复位设备按钮          |
 
-* Press and hold the BOT button before powering on. The board is now in waiting mode for downloading.
+* 上电前按住 BOT 按钮，开发板将进入等待下载模式。
 * 以上命名方式以开发板丝印为准
 
 ### 天线说明
@@ -137,8 +137,8 @@
 
 | 功能         | 颜色                 |
 | ------------ | -------------------- |
-| 模块状态     | RED   (On the modem) |
-| 模块网络状态 | RED   (On the modem) |
+| 模块状态     | 红色   (位于调制解调器上) |
+| 模块网络状态 | 红色   (位于调制解调器上) |
 
 * 模块状态灯和网络状态灯无法关闭
 
@@ -147,31 +147,31 @@
 * [GPS 天线](../../../../datasheet/GPS%20Antenna%20Specifications.pdf)
 * [LTE 天线](../../../../datasheet/LTE%20Antenna%20Specifications.pdf)
 
-#### SIM7000X Series
+#### SIM7000X 系列
 
 * [T-SIM7000G 原理图](../../../../schematic/esp32/T-SIM7000G-200415.pdf)
 * [SIMCOM 官方 SIM7000G 全部数据手册](https://cn.simcom.com/product/SIM7000X.html)
-* [For SIM7000 series documentation，请访问 datasheet 目录。](../../../../datasheet/SIM7000/)
+* [SIM7000 系列文档请访问数据手册目录。](../../../../datasheet/SIM7000/)
 
-#### A7608X Series
+#### A7608X 系列
 
 * [SIMCOM 官方 A7608X 全部数据手册](https://cn.simcom.com/product/A7608X-H-E_SA.html)
-* [For A7608 series documentation，请访问 datasheet 目录。](../../../../datasheet/A76XX/)
+* [A7608 系列文档请访问数据手册目录。](../../../../datasheet/A76XX/)
 
-#### SIM7670G Series
+#### SIM7670G 系列
 
 * [SIMCOM 官方 A7670X 全部数据手册](https://cn.simcom.com/product/A7670X.html)
-* [For A7670X series documentation，请访问 datasheet 目录。](../../../../datasheet/A76XX/)
+* [A7670X 系列文档请访问数据手册目录。](../../../../datasheet/A76XX/)
 
-#### SIM7600X Series
+#### SIM7600X 系列
 
 * [SIMCOM 官方 SIM7600X 全部数据手册](https://cn.simcom.com/product/SIM7600X.html)
-* [For SIM7600 series documentation，请访问 datasheet 目录。](../../../../datasheet/SIM7600X/)
+* [SIM7600 系列文档请访问数据手册目录。](../../../../datasheet/SIM7600X/)
 
-#### SIM7080G Series
+#### SIM7080G 系列
 
 * [SIMCOM 官方 SIM7080G-S3 全部数据手册](https://cn.simcom.com/product/SIM7080G.html)
-* [For SIM7080G-S3 series documentation，请访问 datasheet 目录。](../../../../datasheet/SIM7080/)
+* [SIM7080G-S3 系列文档请访问数据手册目录。](../../../../datasheet/SIM7080/)
 
 ### 常见问题
 
@@ -193,10 +193,10 @@
 
 * **无法上传任何 sketch，请手动进入上传模式。**
    1. 通过 USB 线连接开发板
-   2. Use wires to connect GND and BOT together
-   3. Press RST button
-   4. Release the RST button
-   5. Disconnect BOT from GND
+   2. 使用导线将 GND 与 BOT 连接在一起
+   3. 按下 RST 按钮
+   4. 松开 RST 按钮
+   5. 断开 BOT 与 GND 的连接
    6. 上传 sketch
 
 * **板载开关的作用**
@@ -208,7 +208,7 @@
   2. 仅连接电池时，VBUS 没有电压输出
   3. 如果想连接外部电源而不连接 USB-C，VBUS 引脚是唯一的电压输入引脚。请注意，VBUS 引脚的最大输入为 5V，不要超过 5V
 
-* *Unable to put the modem into sleep mode**
+* *调制解调器无法进入睡眠模式**
   1. PCIE 系列必须移除 VBUS 电感/电阻才能让模块进入睡眠模式
 
   <img  height="480" width="480" src=../pcie-series-esp32/images/pcie.png>

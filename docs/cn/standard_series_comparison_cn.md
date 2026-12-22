@@ -2,7 +2,7 @@
   <img src="../.github/LilyGo_logo.png" alt="LilyGo logo" width="100"/>
 </div>
 
-<h1 align = "center">🌟LilyGo Standard Series🌟</h1>
+<h1 align = "center">🌟LilyGo Standard 系列🌟</h1>
 
 <div align="center">
 
@@ -36,8 +36,8 @@ Standard系列是LilyGo推出的基于ESP32-S3的蜂窝物联网开发板，具�
 
 ### 硬件平台
 - **主控芯片**: ESP32-S3-WROOM-1 (NR16R2)
-- **Flash**: 16MB (Quad-SPI)
-- **PSRAM**: 2MB (Quad-SPI)
+- **Flash**： 16MB (Quad-SPI)
+- **PSRAM**： 2MB (Quad-SPI)
 
 ### 功能特性
 - ✅ QWIIC接口 (I2C/UART)
@@ -45,7 +45,7 @@ Standard系列是LilyGo推出的基于ESP32-S3的蜂窝物联网开发板，具�
 - ✅ GNSS路由到SOC
 - ✅ eSIM焊盘支持
 - ✅ BMS电池管理系统
-- ✅ 摄像头接口 (24 Pin FPC)
+- ✅ 摄像头接口 （24 针 FPC）
 - ✅ 引脚兼容设计
 - ✅ 板载2W(4欧姆)音频放大器(A7670X系列)
 
@@ -66,7 +66,7 @@ Standard系列是LilyGo推出的基于ESP32-S3的蜂窝物联网开发板，具�
 
 ### 接口
 - JST 2.0mm 太阳能接口
-- 24 Pin 0.5mm FPC摄像头接口
+- 24 针 0.5mm FPC摄像头接口
 - QWIIC I2C接口
 - QWIIC UART/I2C接口
 - JST 1.0mm 扬声器接口 (部分型号)
@@ -83,10 +83,10 @@ Standard系列是LilyGo推出的基于ESP32-S3的蜂窝物联网开发板，具�
 - GNSS有源天线接口
 
 ### LED指示灯
-- MODEM STATE (红色)
-- MODEM NET (红色)
-- CHARGE LED (红色)
-- CHARGE DONE LED (绿色)
+- 调制解调器状态 (红色)
+- 调制解调器网络状态 (红色)
+- 充电 LED (红色)
+- 充电完成 LED (绿色)
 
 ## 主要差异
 
@@ -155,11 +155,11 @@ Standard系列是LilyGo推出的基于ESP32-S3的蜂窝物联网开发板，具�
 | T-SIM7670G-S3-Standard | 1         | `AT+CGDRT=1,1; AT+CGSETV=1,1` | `AT+CGDRT=1,1; AT+CGSETV=1,0` |
 | T-SIM7000G-S3-Standard | 48        | `AT+CGPIO=0,48,1,1`           | `AT+CGPIO=0,48,1,0`           |
 | T-SIM7080G-S3-Standard | 5         | `AT+SGPIO=0,5,1,1`            | `AT+SGPIO=0,5,1,0`            |
-| T-SIM7600G-S3-Standard | AUX Power | `AT+CVAUXV=2800; AT+CVAUXS=1` | `AT+CVAUXS=0`                 |
+| T-SIM7600G-S3-Standard | AUX 电源 | `AT+CVAUXV=2800; AT+CVAUXS=1` | `AT+CVAUXS=0`                 |
 
 > [!IMPORTANT]
 >
-> A7670G+GPS 使用外置 GPS 模块，只能使用 [S3_StandardSeries_External_GPS_Shield Example](../../../../examples/S3_StandardSeries_External_GPS_Shield/S3_StandardSeries_External_GPS_Shield.ino)示例.其他 GPS 示例无法使用。
+> A7670G+GPS 使用外置 GPS 模块，只能使用 [S3_StandardSeries_External_GPS_Shield示例](../../../../examples/S3_StandardSeries_External_GPS_Shield/S3_StandardSeries_External_GPS_Shield.ino)示例.其他 GPS 示例无法使用。
 >
 
 ### 5. Arduino IDE配置

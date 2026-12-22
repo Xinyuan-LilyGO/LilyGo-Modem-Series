@@ -16,10 +16,10 @@
 
 ### 产品
 
-| Product                             | SOC            | Flash          | PSRAM         |
+| 产品                             | SOC            | Flash          | PSRAM         |
 | ----------------------------------- | -------------- | -------------- | ------------- |
-| [T-PCIE Main board 4MB Version][1]  | ESP32-WROVER-E | 4MB(Quad-SPI)  | 8MB(Quad-SPI) |
-| [T-PCIE Main board 16MB Version][2] | ESP32-WROVER-E | 16MB(Quad-SPI) | 8MB(Quad-SPI) |
+| [T-PCIE 主板 4MB 版本][1]  | ESP32-WROVER-E | 4MB(Quad-SPI)  | 8MB(Quad-SPI) |
+| [T-PCIE 主板 16MB 版本][2] | ESP32-WROVER-E | 16MB(Quad-SPI) | 8MB(Quad-SPI) |
 
 [1]: https://lilygo.cc/products/a-t-pcie?variant=43043718725813
 [2]: https://lilygo.cc/products/a-t-pcie?variant=42335921832117
@@ -50,7 +50,7 @@
    * [Mac OS](https://www.wch-ic.com/downloads/CH34XSER_MAC_ZIP.html)
 2. 安装 [Arduino IDE](https://www.arduino.cc/en/software)
 3. 安装 [Arduino ESP32](https://docs.espressif.com/projects/arduino-esp32/en/latest/)
-4. 将 `lib` 目录中的所有文件夹复制到 `Sketchbook location` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
+4. 将 `lib` 目录中的所有文件夹复制到 `草图簿位置` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
     * Windows: `C:\Users\%USERNAME%\Documents\Arduino\libraries`
     * MacOS: `$HOME/Documents/Arduino/libraries`
     * Linux: `$HOME/Arduino/libraries`
@@ -62,23 +62,23 @@
 
     | 名称                                 | 值                                   |
     | ------------------------------------ | ------------------------------------ |
-    | Board                                | **ESP32 Dev Module**                 |
-    | Port                                 | 您的端口                             |
-    | CPU Frequency                        | 240MHZ(WiFi/BT)                      |
-    | Core Debug Level                     | None                                 |
-    | Erase All Flash Before Sketch Upload | Disable                              |
-    | Events Run On                        | Core1                                |
-    | Flash Frequency                      | 80MHZ                                |
-    | Flash Mode                           | QIO                                  |
-    | Flash Size                           | **4MB(32Mb)**                        |
-    | JTAG Adapter                         | Disabled                             |
-    | Arduino Runs On                      | Core1                                |
-    | Partition Scheme                     | **Huge APP (3MB No OTA/1MB SPIFFS)** |
-    | PSRAM                                | **Enable**                           |
-    | Upload Speed                         | 921600                               |
-    | Programmer                           | **Esptool**                          |
+    | 开发板                                | **ESP32 Dev Module**                 |
+    | 端口                                 | 您的端口                             |
+    | CPU 频率                        | 240MHZ(WiFi/BT)                      |
+    | 核心调试级别                     | 无                                 |
+    | 上传草图前擦除全部 Flash | 禁用                              |
+    | 事件运行于                        | Core1                                |
+    | Flash 频率                      | 80MHZ                                |
+    | Flash 模式                           | QIO                                  |
+    | Flash 大小                           | **4MB(32Mb)**                        |
+    | JTAG 适配器                         | 禁用d                             |
+    | Arduino 运行于                      | Core1                                |
+    | 分区方案                     | **Huge APP (3MB No OTA/1MB SPIFFS)** |
+    | PSRAM                                | **启用**                           |
+    | 上传速度                         | 921600                               |
+    | 编程器                           | **Esptool**                          |
 
-     * `Partition Scheme` 请根据实际应用选择。例如选择 **Huge APP (3MB No OTA/1MB SPIFFS)** , 更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
+     * `分区方案` 请根据实际应用选择。例如选择 **Huge APP (3MB No OTA/1MB SPIFFS)** , 更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
 
 7. 在打开的ino文件中，选择 `utilities.h` 文件，取消注释 `// #define LILYGO_T_PCIE_XXXX` 这行代码。删除 `//` 并保存文件，即可将此开发板设置为默认配置。名称 **XXXX** 请根据实际版本选择
 
@@ -92,17 +92,17 @@
 > 2. 打开 Arduino IDE 时，会提示有新的库可以更新。请点击不更新。更新后无法保证能够编译、运行等。请确保开发板正常运行后再决定是否更新。要知道由于库的差异，更新后可能会出现问题，或者默认配置（如 TinyGSM）将被覆盖。
 > 3. 如果更新后运行异常，请按照 Arduino 快速入门第 4 条删除 libraries 中的目录，并将 lib 中的文件夹重新拖入 libraries 目录。
 
-### 📍 Pins Map
+### 📍 引脚图
 
-| 名称                    | GPIO NUM | 可用 |
+| 名称                    | GPIO 编号 | 可用 |
 | ----------------------- | -------- | ---- |
-| Modem DC booster enable | 25       | ❌    |
-| Modem TX                | 27       | ❌    |
-| Modem RX                | 26       | ❌    |
-| Modem PWRKEY            | 4        | ❌    |
-| Modem DTR               | 32       | ❌    |
-| Modem RING              | 33       | ❌    |
-| Board LED               | 12       | ❌    |
+| 调制解调器直流升压使能 | 25       | ❌    |
+| 调制解调器 TX                | 27       | ❌    |
+| 调制解调器 RX                | 26       | ❌    |
+| 调制解调器 PWRKEY            | 4        | ❌    |
+| 调制解调器 DTR               | 32       | ❌    |
+| 调制解调器 RING              | 33       | ❌    |
+| 开发板 LED               | 12       | ❌    |
 | PMIC IRQ                | 35       | ❌    |
 | PMIC SDA                | 21       | ✅️    |
 | PMIC SCL                | 22       | ✅️    |
@@ -110,12 +110,12 @@
 * ESP32 型号 GPIO33 及以上只能设置为输入，不能设置为输出
 * I2C引脚是固定的，无法更改。它们已经连接到电源管理集成电路（PMIC）。
 
-### ⚡ Electrical parameters
+### ⚡ 电气参数
 
 | 特性                      | 详情   |
 | ------------------------- | ------ |
 | USB-C 输入电压           | 5V     |
-| ⚡USB-C Charge Max Current | 1000mA |
+| ⚡USB-C 充电最大电流 | 1000mA |
 | 🔋电池电压                 | 3.7V   |
 | 🔋电池类型                 | 仅限单节可充电锂离子/锂聚合物（Li-ion/LiPo）电池（充满电压 4.2 V） |
 
@@ -129,7 +129,7 @@
 
 | 按钮                | 功能                                       |
 | ------------------- | ------------------------------------------ |
-| EN (Close to USB-C) | 复位设备按钮                               |
+| EN (靠近 USB-C) | 复位设备按钮                               |
 | PWR                 | 按住6秒钟可关闭设备，按住1秒钟可打开设备。 |
 
 * 以上命名方式以开发板丝印为准
@@ -147,9 +147,9 @@
 
 | 功能         | 颜色                          |
 | ------------ | ----------------------------- |
-| 模块状态     | RED   (On the modem)          |
-| 模块网络状态 | RED    (On the modem)          |
-| 充电 LED     | BLUE  (Near the ON BOARD LED) |
+| 模块状态     | 红色   (位于调制解调器上)          |
+| 模块网络状态 | 红色    (位于调制解调器上)          |
+| 充电 LED     | 蓝色  (靠近板载 LED) |
 
 * 模块状态灯和网络状态灯无法关闭
 
@@ -158,31 +158,31 @@
 * [GPS 天线](../../../../datasheet/GPS%20Antenna%20Specifications.pdf)
 * [LTE 天线](../../../../datasheet/LTE%20Antenna%20Specifications.pdf)
 
-#### SIM7000X Series
+#### SIM7000X 系列
 
 * [T-SIM7000G 原理图](../../../../schematic/esp32/T-SIM7000G-200415.pdf)
 * [SIMCOM 官方 SIM7000G 全部数据手册](https://cn.simcom.com/product/SIM7000X.html)
-* [For SIM7000 series documentation，请访问 datasheet 目录。](../../../../datasheet/SIM7000/)
+* [SIM7000 系列文档请访问数据手册目录。](../../../../datasheet/SIM7000/)
 
-#### A7608X Series
+#### A7608X 系列
 
 * [SIMCOM 官方 A7608X 全部数据手册](https://cn.simcom.com/product/A7608X-H-E_SA.html)
-* [For A7608 series documentation，请访问 datasheet 目录。](../../../../datasheet/A76XX/)
+* [A7608 系列文档请访问数据手册目录。](../../../../datasheet/A76XX/)
 
-#### SIM7670G Series
+#### SIM7670G 系列
 
 * [SIMCOM 官方 A7670X 全部数据手册](https://cn.simcom.com/product/A7670X.html)
-* [For A7670X series documentation，请访问 datasheet 目录。](../../../../datasheet/A76XX/)
+* [A7670X 系列文档请访问数据手册目录。](../../../../datasheet/A76XX/)
 
-#### SIM7600X Series
+#### SIM7600X 系列
 
 * [SIMCOM 官方 SIM7600X 全部数据手册](https://cn.simcom.com/product/SIM7600X.html)
-* [For SIM7600 series documentation，请访问 datasheet 目录。](../../../../datasheet/SIM7600X/)
+* [SIM7600 系列文档请访问数据手册目录。](../../../../datasheet/SIM7600X/)
 
-#### SIM7080G Series
+#### SIM7080G 系列
 
 * [SIMCOM 官方 SIM7080G-S3 全部数据手册](https://cn.simcom.com/product/SIM7080G.html)
-* [For SIM7080G-S3 series documentation，请访问 datasheet 目录。](../../../../datasheet/SIM7080/)
+* [SIM7080G-S3 系列文档请访问数据手册目录。](../../../../datasheet/SIM7080/)
 
 ### 常见问题
 
@@ -219,7 +219,7 @@
   2. 仅连接电池时，VBUS 没有电压输出
   3. 如果想连接外部电源而不连接 USB-C，VBUS 引脚是唯一的电压输入引脚。请注意，VBUS 引脚的最大输入为 5V，不要超过 5V
 
-* *Unable to put the modem into sleep mode**
+* *调制解调器无法进入睡眠模式**
   1. PCIE 系列必须移除 VBUS 电感/电阻才能让模块进入睡眠模式
 
   <img  height="480" width="480" src=./images/pcie.png>

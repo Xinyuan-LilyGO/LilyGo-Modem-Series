@@ -12,11 +12,11 @@
 
 ## 概述
 
-* This page introduces the hardware parameters related to `LilyGo SIM7670G ESP32S3 版本`
+* 本页介绍 `LilyGo SIM7670G ESP32S3 版本`
 
 ### 产品
 
-| Product                 | SOC              | Flash          | PSRAM    |
+| 产品                 | SOC              | Flash          | PSRAM    |
 | ----------------------- | ---------------- | -------------- | -------- |
 | [T-SIM7670G ESP32S3][1] | ESP32-S3-WROOM-1 | 16MB(Quad-SPI) | 8MB(OPI) |
 
@@ -24,11 +24,11 @@
 
 ### 模块差异
 
-| 型号     | GPS | 电话 | SMS | Frequency band                                                                                         |
+| 型号     | GPS | 电话 | SMS | 频段                                                                                         |
 | -------- | --- | ---- | --- | ------------------------------------------------------------------------------------------------------ |
 | SIM7670G | ✅   | ❌    | ✅   | LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66 LTE-TDD:B34/B38/B39/B40/B41 GSM:❌ |
 
-* SMS: `SIM7670G-MNGV 2374B04` version supports SMS function,but it requires the operator base station to support SMS Over SGS service to send, otherwise it will be invalid
+* SMS: `SIM7670G-MNGV 2374B04` 版本支持短信功能，但运营商基站必须支持 SMS Over SGS 服务才能发送，否则短信将无效
 
 ### PlatformIO 快速入门
 
@@ -38,10 +38,10 @@
 4. 重启 `Visual Studio Code` 后，选择左上角的 `文件` -> `打开文件夹` -> 选择 `LilyGo-Modem-Series` 目录
 5. 等待第三方依赖库安装完成
 6. 点击 `platformio.ini` 文件，在 `platformio` 栏中
-7. Cancel the `;` symbol in front of the line `default_envs = T-SIM7670G` and use `T-SIM7670G` as the default environment
+7. 删除以下行前的 `;` 符号 `default_envs = T-SIM7670G`，并使用 `T-SIM7670G` 作为默认环境
 8. 取消注释 `src_dir = xxxx` 中的一行，确保只有一行有效。例如，要启用 `src_dir = examples/ATdebug`，删除前面的 `;` 符号并保存文件。现在将编译 ATDebug 示例。
 9. 点击左下角的 (✔) 符号进行编译
-10. Connect the board to the computer USB-C , Micro-USB is used for module firmware upgrade
+10. 通过 USB-C 将开发板连接到电脑，Micro-USB 用于模块固件升级
 11. 点击 (→) 上传固件
 12. 点击（插头符号）监控串口输出
 13. 如果无法写入，或 USB 设备持续闪烁，请查看下方的 **常见问题**
@@ -50,7 +50,7 @@
 
 1. 安装 [Arduino IDE](https://www.arduino.cc/en/software)
 2. 安装 [Arduino ESP32](https://docs.espressif.com/projects/arduino-esp32/en/latest/)
-3. 将 `lib` 目录中的所有文件夹复制到 `Sketchbook location` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
+3. 将 `lib` 目录中的所有文件夹复制到 `草图簿位置` 目录。如何找到您自己的库位置，[请查看这里](https://support.arduino.cc/hc/en-us/articles/4415103213714-Find-sketches-libraries-board-cores-and-other-files-on-your-computer)
     * Windows: `C:\Users\%USERNAME%\Documents\Arduino\libraries`
     * MacOS: `$HOME/Documents/Arduino/libraries`
     * Linux: `$HOME/Arduino/libraries`
@@ -62,25 +62,25 @@
 
     | 名称                                 | 值                                  |
     | ------------------------------------ | ----------------------------------- |
-    | Board                                | **ESP32S3 Dev Module**              |
-    | Port                                 | 您的端口                            |
-    | USB CDC On Boot                      | Enable                              |
-    | CPU Frequency                        | 240MHZ(WiFi)                        |
-    | Core Debug Level                     | None                                |
-    | USB DFU On Boot                      | Disable                             |
-    | Erase All Flash Before Sketch Upload | Disable                             |
-    | Flash Mode                           | QIO 80Mhz                           |
-    | Flash Size                           | **16MB(128Mb)**                     |
-    | Arduino Runs On                      | Core1                               |
-    | USB Firmware MSC On Boot             | Disable                             |
-    | Partition Scheme                     | **16M Flash (3MB APP/9.9MB FATFS)** |
+    | 开发板                                | **ESP32S3 Dev Module**              |
+    | 端口                                 | 您的端口                            |
+    | 启动时启用 USB CDC                      | 启用                              |
+    | CPU 频率                        | 240MHZ(WiFi)                        |
+    | 核心调试级别                     | 无                                |
+    | 启动时启用 USB DFU                      | 禁用                             |
+    | 上传草图前擦除全部 Flash | 禁用                             |
+    | Flash 模式                           | QIO 80Mhz                           |
+    | Flash 大小                           | **16MB(128Mb)**                     |
+    | Arduino 运行于                      | Core1                               |
+    | 启动时启用 USB 固件 MSC             | 禁用                             |
+    | 分区方案                     | **16M Flash (3MB APP/9.9MB FATFS)** |
     | PSRAM                                | **OPI PSRAM**                       |
-    | Upload Speed                         | 921600                              |
-    | Programmer                           | **Esptool**                         |
+    | 上传速度                         | 921600                              |
+    | 编程器                           | **Esptool**                         |
 
-     * `Partition Scheme` 请根据实际应用选择。例如选择 **16M Flash (3MB APP/9.9MB FATFS)** , 更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
+     * `分区方案` 请根据实际应用选择。例如选择 **16M Flash (3MB APP/9.9MB FATFS)** , 更多分区方案请查看[这里](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/partition-tables.html)
 
-6. In the open sketch, select the `utilities.h` file and uncomment the line `// #define LILYGO_T_SIM7670G_S3`. Delete the `//` and save the file to use this board as the default configuration.
+6. 在打开的草图中选择 `utilities.h` 文件，取消以下行的注释 `// #define LILYGO_T_SIM7670G_S3`. 删除 `//` 并保存文件，将此开发板设为默认配置。
 
    ![board_select](../../../static/board_select.jpg)
 
@@ -92,17 +92,17 @@
 > 2. 打开 Arduino IDE 时，会提示有新的库可以更新。请点击不更新。更新后无法保证能够编译、运行等。请确保开发板正常运行后再决定是否更新。要知道由于库的差异，更新后可能会出现问题，或者默认配置（如 TinyGSM）将被覆盖。
 > 3. 如果更新后运行异常，请按照 Arduino 快速入门第 4 条删除 libraries 中的目录，并将 lib 中的文件夹重新拖入 libraries 目录。
 
-### 📍 Pins Map
+### 📍 引脚图
 
-| 名称            | GPIO NUM | 可用 |
+| 名称            | GPIO 编号 | 可用 |
 | --------------- | -------- | ---- |
-| Modem TX        | 11       | ❌    |
-| Modem RX        | 10       | ❌    |
-| Modem PWRKEY    | 18       | ❌    |
-| Modem RESET     | 17       | ❌    |
-| Modem RING      | 3        | ❌    |
-| Modem DTR       | 9        | ❌    |
-| Board LED       | 12       | ❌    |
+| 调制解调器 TX        | 11       | ❌    |
+| 调制解调器 RX        | 10       | ❌    |
+| 调制解调器 PWRKEY    | 18       | ❌    |
+| 调制解调器 RESET     | 17       | ❌    |
+| 调制解调器 RING      | 3        | ❌    |
+| 调制解调器 DTR       | 9        | ❌    |
+| 开发板 LED       | 12       | ❌    |
 | 电池 ADC 引脚   | 4        | ❌    |
 | 太阳能 ADC 引脚 | 5        | ❌    |
 | SD SCK          | 21       | ❌    |
@@ -112,25 +112,25 @@
 
 > [!TIP]
 >
-> [ESP32-S3 Consolidated Pin Overview](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf)
+> [ESP32-S3 引脚总览](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf)
 >
-> Input/Output: Any GPIO not listed can be used as input/output.
+> 输入/输出：未列出的 GPIO 均可用作输入或输出。
 >
-> ADC Pins: Only pins 1-21 are allowed as ADC inputs.
+> ADC 引脚：仅允许引脚 1 至 21 作为 ADC 输入。
 >
-> IO0/IO3/IO45/IO46 are Strapping Pins; their use is limited. Please see the **Strapping Pins** section of the [online documentation](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) for details.
+> IO0/IO3/IO45/IO46 是启动配置引脚，使用受限。详情请参阅[在线文档](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf)中的 **启动配置引脚** 部分。
 >
 
 ### 模块引脚
 
-| 名称                 | GPIO NUM | 使能电平 | AT 命令                        |
+| 名称                 | GPIO 编号 | 使能电平 | AT 命令                        |
 | -------------------- | -------- | -------- | ------------------------------ |
-| GPS Ant Power Enable | 4        | High     | `AT+CGDRT=4,1 ; AT+CGSETV=4,1` |
+| GPS 天线电源 启用 | 4        | 高电平     | `AT+CGDRT=4,1 ; AT+CGSETV=4,1` |
 
 > [!IMPORTANT]
 > 🚨 **使用 GPS/GNSS 前必须先开启有源天线供电！** SIM7670G-S3 使用模块 GPIO4 控制天线电源；请先发送 `AT+CGDRT=4,1; AT+CGSETV=4,1` 开启供电，否则将无法定位或无法获得 GPS fix。不使用 GPS/GNSS 时，可发送 `AT+CGDRT=4,1; AT+CGSETV=4,0` 关闭天线供电以降低功耗。
 
-### ⚡ Electrical parameters
+### ⚡ 电气参数
 
 | 特性                      | 详情  |
 | ------------------------- | ----- |
@@ -159,7 +159,7 @@
 > 5. VBUS 引脚是除电池外唯一为开发板供电的接口；没有其他方式。
 > 6. USB/VBUS 引脚输入必须能够提供至少 2A 的峰值电流，且电压不得低于 5V，否则将触发低压自动关机。
 
-### ⚡Battery Protector Description
+### ⚡电池保护器说明
 
 | 特性     | 详情       |
 | -------- | ---------- |
@@ -179,13 +179,13 @@
 
 | 按钮                     | 功能                                                                                 |
 | ------------------------ | ------------------------------------------------------------------------------------ |
-| BOOT(Close to esp)       | Customizable function/Download mode                                                  |
+| BOOT（靠近 ESP）       | 自定义功能/下载模式                                                  |
 | RST                      | 复位设备按钮                                                                         |
-| SIM-BOOT(Close to modem) | 模块升级模式                                                                         |
-| PWR(Close to modem)      | When the battery is first connected, press PWR to activate the battery power supply. |
+| SIM-BOOT（靠近调制解调器） | 模块升级模式                                                                         |
+| PWR（靠近调制解调器）      | 首次连接电池时，按下 PWR 以启用电池供电。 |
 
-* Press and hold the `BOOT` button before powering on. The board is now in waiting mode for downloading.
-* Before powering on, keep the `SIM-BOOT` button pressed to put the modem into firmware update mode.
+* 上电前按住 `BOOT` 按钮，开发板将进入等待下载模式。
+* 上电前按住 `SIM-BOOT` 按钮，使调制解调器进入固件更新模式。
 * 以上命名方式以开发板丝印为准
 
 ### 天线说明
@@ -202,11 +202,11 @@
 
 | 功能         | 颜色                             |
 | ------------ | -------------------------------- |
-| 模块状态     | RED   (Near the modem)           |
-| 模块网络状态 | RED   (Near the modem)           |
-| 充电 LED     | RED  (Near the battery switch)   |
-| 充电完成 LED | GREEN  (Near the battery switch) |
-| 板载 LED     | BLUE  (Near the RST button)      |
+| 模块状态     | 红色   (靠近调制解调器)           |
+| 模块网络状态 | 红色   (靠近调制解调器)           |
+| 充电 LED     | 红色  (靠近电池开关)   |
+| 充电完成 LED | 绿色  (靠近电池开关) |
+| 板载 LED     | 蓝色（靠近 RST 按钮）      |
 
 * 模块状态灯和网络状态灯无法关闭
 
@@ -216,7 +216,7 @@
 * [LTE 天线](../../../../datasheet/LTE%20Antenna%20Specifications.pdf)
 * [T-SIM7670G 原理图](../../../../schematic/esp32s3/T-SIM7670G-S3-V1.1.pdf)
 * [SIMCOM 官方 SIM7670G 全部数据手册](https://cn.simcom.com/product/SIM7670X.html)
-* [For SIM7670G series documentation，请访问 datasheet 目录。](../../../../datasheet/SIM767X/)
+* [SIM7670G 系列文档请访问数据手册目录。](../../../../datasheet/SIM767X/)
 * [开发板尺寸](../../../../dimensions/esp32s3/T-SIM7670G-S3.dxf)
 
 ### 常见问题
@@ -229,10 +229,10 @@
 
 * **无法上传任何 sketch，请手动进入上传模式。**
    1. 通过 USB 线连接开发板
-   2. Press and hold the **BOOT** button , While still pressing the **BOOT** button
-   3. Press **RST** button
-   4. Release the **RST** button
-   5. Release the **BOOT** button
+   2. 按住 **BOOT** 按钮
+   3. 按下 **RST** 按钮
+   4. 松开 **RST** 按钮
+   5. 松开 **BOOT** 按钮
    6. 上传 sketch
 
 * **板载开关的作用**
@@ -245,6 +245,6 @@
   3. 如果想连接外部电源而不连接 USB-C，VBUS 引脚是唯一的电压输入引脚。请注意，VBUS 引脚的最大输入为 5V，不要超过 5V
 
 * 可以使用其他 GPS 天线吗？
-  1. 外部 GPS 天线必须是 3.3V 供电的有源 GPS 天线。 For example, the [MK-76](https://www.rfmw.com/datasheets/sanav/mk-76.pdf) 支持 2.5-5.5V，兼容。大多数有源 GPS 天线支持 2.5-5.5V 供电。详情请参考 GPS 天线数据手册。
+  1. 外部 GPS 天线必须是 3.3V 供电的有源 GPS 天线。 例如，[MK-76](https://www.rfmw.com/datasheets/sanav/mk-76.pdf) 支持 2.5-5.5V，兼容。大多数有源 GPS 天线支持 2.5-5.5V 供电。详情请参考 GPS 天线数据手册。
 
 [2]: https://item.szlcsc.com/datasheet/DW01V/140050.html?spm=sc.it.pdf.fd&lcsc_vid=QgRWVldWE1dZAwECQFUMVgYHFFRdXlxWRlELVFQFTgMxVlNTT1hdUldfQ1JeXjsOAxUeFF5JWBYZEEoEHg8JSQcJGk4%3D

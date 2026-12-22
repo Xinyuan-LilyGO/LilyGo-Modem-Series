@@ -24,14 +24,14 @@
 | T-SIM7670G-Standard-Series       | ✅   |
 | T-SIM7080G-Standard-Series       | ✅   |
 | T-A7670X-Standard-Series         | ✅   |
-| T-SIM7670G-ESP32S3 Version       | ✅   |
-| T-A7608X-ESP32S3 Version         | ✅   |
-| T-A7670X-ESP32 Version           | ✅   |
-| T-A7608X-ESP32 Version           | ✅   |
-| T-SIM7000G-ESP32 Version         | ✅   |
-| T-SIM7600G-ESP32 Version         | ✅   |
-| T-SIM7080G-ESP32S3 (PMU Version) | ❌   |
-| T-A7670G+L76K-ESP32 Version      | ❌   |
+| T-SIM7670G-ESP32S3 版本       | ✅   |
+| T-A7608X-ESP32S3 版本         | ✅   |
+| T-A7670X-ESP32 版本           | ✅   |
+| T-A7608X-ESP32 版本           | ✅   |
+| T-SIM7000G-ESP32 版本         | ✅   |
+| T-SIM7600G-ESP32 版本         | ✅   |
+| T-SIM7080G-ESP32S3（PMU 版本） | ❌   |
+| T-A7670G+L76K-ESP32 版本      | ❌   |
 
 > [!IMPORTANT]
 >
@@ -73,7 +73,7 @@
 | D1         | 15   | R14    |
 | SDA        | 3    | X      |
 | SCL        | 2    | X      |
-| Sensor IRQ | 21   | R12    |
+| 传感器 IRQ | 21   | R12    |
 
 #### T-A7670X-ESP32
 
@@ -85,7 +85,7 @@
 | D1         | 18   | R23    |
 | SDA        | 21   | X      |
 | SCL        | 22   | X      |
-| Sensor IRQ | 32   | R19    |
+| 传感器 IRQ | 32   | R19    |
 
 * 不适用于 ESP32 A7670G+GPS 产品
 
@@ -99,7 +99,7 @@
 | D1         | 18   | R23    |
 | SDA        | 21   | X      |
 | SCL        | 22   | X      |
-| Sensor IRQ | 32   | R19    |
+| 传感器 IRQ | 32   | R19    |
 
 #### T-A7608X-ESP32S3
 
@@ -111,7 +111,7 @@
 | D1         | 11   | R15    |
 | SDA        | 2    | X      |
 | SCL        | 1    | X      |
-| Sensor IRQ | 8    | R18    |
+| 传感器 IRQ | 8    | R18    |
 
 #### T-SIM7670G-ESP32S3
 
@@ -123,7 +123,7 @@
 | D1         | 16   | R15    |
 | SDA        | 2    | X      |
 | SCL        | 1    | X      |
-| Sensor IRQ | 8    | R18    |
+| 传感器 IRQ | 8    | R18    |
 
 #### T-SIM7000G-ESP32 或 T-SIM7070G-ESP32
 
@@ -135,7 +135,7 @@
 | D1         | 19   | R23    |
 | SDA        | 21   | X      |
 | SCL        | 22   | X      |
-| Sensor IRQ | 32   | R19    |
+| 传感器 IRQ | 32   | R19    |
 
 #### T-SIM7600G-ESP32
 
@@ -147,7 +147,7 @@
 | D1         | 18   | R23    |
 | SDA        | 21   | X      |
 | SCL        | 22   | X      |
-| Sensor IRQ | 5    | R27    |
+| 传感器 IRQ | 5    | R27    |
 
 * A0 不可用；没有可用的 GPIO。
 * 由于兼容性设计，使用 SIM7600G-ESP32 版本时，排针必须对准顶部（ESP32 侧）再插入。然后，使用时需要短接下图所示的两个点。
