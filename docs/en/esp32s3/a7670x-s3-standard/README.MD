@@ -253,9 +253,14 @@ The power-on sequence is: power on all cameras -> power off all cameras -> delay
 > Please note that the development board will not power on when connected to an 18650 battery. To activate battery power, you can use the following method to activate the BMS.
 >
 > Method: Plug into the USB-C port labeled ESP-USB. Please note that the Modem-USB port will not power or charge the development board.
+> 
 >
 > Please note that even if the power switch is off, you still need to activate the BMS as described above to power the development board.
 > If you briefly turn the power switch off, turning it back on will also reconnect the battery power, eliminating the need to reconnect the USB port to activate the BMS.
+>
+> To exit shipping mode, connect a power source—either via the USB-C port or the solar input interface—that provides a sufficient charging voltage; this will trigger the chip to exit shipping mode.
+> 
+
 
 ### Connector Description
 

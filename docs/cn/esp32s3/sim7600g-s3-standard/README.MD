@@ -216,6 +216,9 @@ The power-on sequence is: power on all cameras -> power off all cameras -> delay
 >
 > 请注意，即使电源开关关闭，您仍需要按照上述方法激活 BMS 才能为开发板供电。
 > 如果您短暂关闭电源开关，重新打开也会重新连接电池电源，无需重新连接 USB 端口来激活 BMS。
+>
+> 船运模式的退出条件是插入USB-C或者太阳能输入接口达到可充电电压就能够让芯片退出船运模式
+>
 
 ### 连接器
 
