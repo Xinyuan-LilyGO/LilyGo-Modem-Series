@@ -110,7 +110,7 @@ const bandProfiles = {
   a7670e:'LTE-FDD:B1/B3/B5/B7/B8/B20; GSM:900/1800MHz',
   a7670eLte:'LTE-FDD:B1/B3/B5/B7/B8/B20',
   a7670sa:'LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B28/B66; GSM:850/900/1800/1900MHz',
-  a7670g:'LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B12/B13/B18/B19/B20/B25/B26/B28/B66; LTE-TDD:B34/B38/B39/B40/B41; GSM:850/900/1800/1900MHz',
+  a7670g:'LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B20/B28/B66; LTE-TDD:B34/B38/B39/B40/B41; GSM:850/900/1800/1900MHz',
   a7608e:'LTE-FDD:B1/B3/B5/B7/B8/B20; LTE-TDD:B38/B40/B41; WCDMA:B1/B8; GSM:900/1800MHz',
   a7608sa:'LTE-FDD:B1/B2/B3/B4/B5/B7/B8/B20/B28/B66; LTE-TDD:B38/B40/B41; WCDMA:B1/B2/B5/B8; GSM:850/900/1800/1900MHz',
   sim7000g:'Cat-M:B1/B2/B3/B4/B5/B8/B12/B13/B18/B19/B20/B26/B28/B39; Cat-NB:B1/B2/B3/B5/B8/B12/B13/B17/B18/B19/B20/B26/B28; GSM:850/900/1800/1900MHz',
@@ -228,6 +228,15 @@ Object.assign(translations.zh, {
 Object.assign(translations.ja, {
   mcuPlatforms:'プラットフォーム種別', productionDetails:'選定情報', bands:'対応バンド', bmsMainboard:'ホスト基板に依存', bmsIp5306:'IP5306 電源管理 / バッテリー保護', operatingVoltage:'動作電圧', esimPad:'eSIM パッド', onboardAmp:'オンボード 1 W アンプ', pinCompatibility:'ピン互換性', standardCompatible:'Standard シリーズ互換', gnssCellularExclusive:'GNSS / セルラー排他'
 });
+Object.assign(translations.en, {
+  a7670gLlseRegionalWarning:'A7670G-LLSE does not support some Japan and South Korea bands. Check local carrier bands before ordering.'
+});
+Object.assign(translations.zh, {
+  a7670gLlseRegionalWarning:'A7670G-LLSE 不支持日本和韩国的部分频段，订购前请确认当地运营商频段。'
+});
+Object.assign(translations.ja, {
+  a7670gLlseRegionalWarning:'A7670G-LLSE は日本と韓国の一部周波数帯に対応していません。購入前に現地キャリアの周波数帯を確認してください。'
+});
 Object.assign(countryLabels.en, { japan:'Japan' });
 Object.assign(countryLabels.zh, { japan:'日本' });
 Object.assign(countryLabels.ja, { japan:'日本' });
@@ -251,6 +260,7 @@ const state = { search:'', series:new Set(), country:new Set(), network:new Set(
 const grid = document.querySelector('#board-grid');
 
 function t(key) { return translations[state.language][key] || translations.en[key] || key; }
+function regionalWarning(board) { return /A7670G-LLSE/.test(board.modem) ? t('a7670gLlseRegionalWarning') : ''; }
 function regionText(board, index=0) { return regionLabels[state.language][board.region.key][index]; }
 function countryText(key) { return countryLabels[state.language][key] || key; }
 function smsText(board) { return t(`sms${board.sms[0].toUpperCase()}${board.sms.slice(1)}`); }
@@ -279,9 +289,11 @@ function localPitch(board) {
   return state.language === 'zh' ? `${board.network} 开发板, 基于 ${board.platform}, 适合对应地区的蜂窝通信产品. ` : `${board.platform} ベースの ${board.network} ボード. 対象地域のセルラー製品に適しています. `;
 }
 function localCaution(board) {
+  const regionalWarningText = regionalWarning(board);
   if (state.language === 'en') {
     const exclusiveWarning = 'GNSS and cellular data cannot be enabled at the same time.';
-    return board.gnssCellularExclusive && !/cannot.*simultaneously|mutually exclusive/i.test(board.caution) ? `${board.caution} ${exclusiveWarning}` : board.caution;
+    const caution = board.gnssCellularExclusive && !/cannot.*simultaneously|mutually exclusive/i.test(board.caution) ? `${board.caution} ${exclusiveWarning}` : board.caution;
+    return [caution, regionalWarningText].filter(Boolean).join(' ');
   }
   if (board.id === 'h606') return state.language === 'zh' ? '充电前需关闭 PMU TS 引脚检测. GNSS 与蜂窝数据不能同时工作;太阳能输入只能为电池充电. ' : '充電前に PMU の TS ピン検出を無効化してください. GNSS とセルラーデータは同時動作できず、ソーラー入力はバッテリー充電専用です. ';
   if (board.id === 'h700') return state.language === 'zh' ? '不支持电池、充电及太阳能输入;V1.0 与 V1.1 的引脚定义不同. ' : 'バッテリー、充電、ソーラー入力は非対応. V1.0 と V1.1 ではピン配置が異なります. ';
@@ -291,7 +303,7 @@ function localCaution(board) {
   const exclusiveWarning = board.gnssCellularExclusive
     ? (state.language === 'zh' ? 'GNSS 与蜂窝数据不能同时启用. ' : 'GNSS とセルラーデータは同時に有効化できません. ')
     : '';
-  return `${powerWarning}${exclusiveWarning}`;
+  return `${powerWarning}${exclusiveWarning}${regionalWarningText}`;
 }
 function escapeHtml(value) { return String(value).replace(/[&<>'"]/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char])); }
 
@@ -342,7 +354,7 @@ function renderCards() {
   updateCatalogStats();
   grid.innerHTML = visible.map(board => `<article class="board-card ${state.compare.includes(board.id) ? 'selected' : ''} ${board.series === 'PCIe modem' ? 'pcie-card' : ''}" data-id="${board.id}">
     <div class="card-image"><span class="card-series">${board.sku} / ${seriesCode(board.series)}</span><label class="compare-check">${t('compare')} <input type="checkbox" data-compare="${board.id}" ${state.compare.includes(board.id) ? 'checked' : ''} aria-label="${t('compare')} ${board.name} ${board.sku}"></label><img src="${board.image}" alt="${board.name}"></div>
-    <div class="card-body"><p class="card-kicker">${board.sku}</p><h3 class="card-title">${board.name}</h3><p class="card-modem">${board.modem}</p><p class="card-network"><span>${t('network').toUpperCase()}</span>${board.network}</p><p class="card-region"><span aria-hidden="true">●</span>${regionText(board)}</p><p class="card-bands" title="${escapeHtml(board.bands)}"><span>${t('bands')}</span>${escapeHtml(board.bands)}</p><div class="card-specs"><div class="spec spec-wide"><span class="spec-label">MCU</span><span class="spec-value">${board.platform}</span></div><div class="spec"><span class="spec-label">GNSS</span><span class="spec-value">${boolValue(board.gnss)}</span></div><div class="spec"><span class="spec-label">${t('voice')}</span><span class="spec-value">${boolValue(board.voice)}</span></div><div class="spec"><span class="spec-label">${t('sms')}</span><span class="spec-value" title="${smsText(board)}">${smsText(board)}</span></div><div class="spec"><span class="spec-label">GPIO</span><span class="spec-value">${gpioCardValue(board.gpio)}</span></div></div><div class="card-footer"><div class="tag-row">${board.tags.slice(0,2).map(tag => `<span class="tag">${tag}</span>`).join('')}</div><button class="detail-link" data-detail="${board.id}" type="button">${t('details')} <span>→</span></button></div></div></article>`).join('');
+    <div class="card-body"><p class="card-kicker">${board.sku}</p><h3 class="card-title">${board.name}</h3><p class="card-modem">${board.modem}</p><p class="card-network"><span>${t('network').toUpperCase()}</span>${board.network}</p><p class="card-region"><span aria-hidden="true">●</span>${regionText(board)}</p><p class="card-bands" title="${escapeHtml(board.bands)}"><span>${t('bands')}</span>${escapeHtml(board.bands)}</p>${regionalWarning(board) ? `<p class="card-note">${escapeHtml(regionalWarning(board))}</p>` : ''}<div class="card-specs"><div class="spec spec-wide"><span class="spec-label">MCU</span><span class="spec-value">${board.platform}</span></div><div class="spec"><span class="spec-label">GNSS</span><span class="spec-value">${boolValue(board.gnss)}</span></div><div class="spec"><span class="spec-label">${t('voice')}</span><span class="spec-value">${boolValue(board.voice)}</span></div><div class="spec"><span class="spec-label">${t('sms')}</span><span class="spec-value" title="${smsText(board)}">${smsText(board)}</span></div><div class="spec"><span class="spec-label">GPIO</span><span class="spec-value">${gpioCardValue(board.gpio)}</span></div></div><div class="card-footer"><div class="tag-row">${board.tags.slice(0,2).map(tag => `<span class="tag">${tag}</span>`).join('')}</div><button class="detail-link" data-detail="${board.id}" type="button">${t('details')} <span>→</span></button></div></div></article>`).join('');
   document.querySelector('#empty-state').hidden = visible.length !== 0;
   grid.hidden = visible.length === 0;
   renderActiveFilters(); renderCompareTray();

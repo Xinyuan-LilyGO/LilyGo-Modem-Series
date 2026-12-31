@@ -99,6 +99,7 @@ body[data-theme="dark"] .outline-button:hover { background:var(--ink); color:var
   margin-right:7px;
   text-transform:uppercase;
 }
+.card-note { margin:-2px 0 12px; color:var(--orange); font-size:9px; line-height:1.45; }
 .detail-cell-wide { grid-column:1 / -1; }
 .detail-cell-wide strong,
 .comparison-table td { overflow-wrap:anywhere; }
