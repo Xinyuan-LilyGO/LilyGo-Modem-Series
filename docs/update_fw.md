@@ -24,7 +24,7 @@
 >
 > Before upgrading, please send "AT+SIMCOMATI" to check the hardware version. If the wrong version of firmware is written, the modem may be damaged.
 
-* [A7670X//A7608X Flash Tools](https://drive.google.com/file/d/12nt5-wcsUT6bRaEhfOMBSq0EhOl8R2by/view?usp=sharing)
+* [A7670X//A7608X Flash Tools](https://drive.google.com/file/d/1zl6SaGKnlKDTCVtTwNcNdi8N7GTZAjAg/view?usp=sharing)
 * [SIM7670G Flash Tools](https://drive.google.com/file/d/1-CHQOXQhCJRr1S8rP_AGHVWGqE823wem/view?usp=sharing)
 
 ## Firmware
@@ -56,9 +56,19 @@
 
 ### A7670E-LASE No GPS
 
+> [!IMPORTANT]
+> The following firmware is intended exclusively for modems with the part number (PN) prefix **S2-109ZT**-XXXX. Before flashing, you must verify the initial digits of the PN found on the modem's label; ensure they match, as flashing the wrong firmware will result in the loss of RF calibration data.
+>
+
 <!-- * [A7670E-LASE B14](https://drive.google.com/file/d/1ERblToPH4FoAo2dVYn3B--u_FzhIzeMQ/view?usp=sharing) Known HTTP 715 Errors Don't use this version-->
-* [A7670E-LASE A124B01](https://drive.google.com/file/d/1-14KABQxVgjcJjJVuofp1BkZd0VYZVWA/view?usp=sharing)<!-- 20241008 Update Fixed  HTTP 715 error-->
-* 🆕[A7670E-LASE A124B02](https://drive.google.com/file/d/1PJ6xogfZqH1fFin-V_Mio9rExiVIL-lz/view?usp=sharing)
+* [A7670E-LASE PN:S2-109ZT A124B01](https://drive.google.com/file/d/1-14KABQxVgjcJjJVuofp1BkZd0VYZVWA/view?usp=sharing)<!-- 20241008 Update Fixed  HTTP 715 error-->
+* 🆕[A7670E-LASE PN:S2-109ZT A124B02](https://drive.google.com/file/d/1PJ6xogfZqH1fFin-V_Mio9rExiVIL-lz/view?usp=sharing)
+
+> [!IMPORTANT]
+> The following firmware is intended exclusively for modems with the part number (PN) prefix **S2-10DE2**-XXXX. Before flashing, you must verify the initial digits of the PN found on the modem's label; ensure they match, as flashing the wrong firmware will result in the loss of RF calibration data.
+>
+
+* [A7670E-LASE PN:S2-10DE2 A124B02](https://drive.google.com/file/d/1SKePeoxEMa99xt0-lWTUXp7v1ad_OTKJ/view?usp=sharing)
 
 ------------------------
 
